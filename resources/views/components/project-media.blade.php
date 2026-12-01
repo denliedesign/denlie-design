@@ -1,4 +1,4 @@
-@props(['image', 'alt', 'caption', 'device' => 'browser', 'video' => null, 'label' => 'Product preview'])
+@props(['image', 'alt', 'caption', 'device' => 'browser', 'video' => null, 'label' => 'Product screenshot'])
 @php($size = getimagesize(public_path(ltrim($image, '/'))))
 <figure {{ $attributes->class(['project-media', 'project-media--' . $device]) }}>
     <div class="project-media-stage">

@@ -1,19 +1,19 @@
 @extends('layouts.denlie')
-@section('title', 'The road to Denlie Platform | Denlie Design Portfolio')
-@section('description', 'From private level placements in 2020 to Family Flex Scheduler, Ascension, MDU Levels, and Denlie Platform. A software portfolio by Dennis Williams II.')
+@section('title', 'The road to Denlie | Denlie Design Portfolio')
+@section('description', 'From private level placements in 2020 to Family Flex Scheduler, Ascension, MDU Levels, and Denlie. A software portfolio by Dennis Williams II.')
 @push('styles')
     <link rel="stylesheet" href="{{ asset('css/class-match-journey.css') }}">
 @endpush
 @section('content')
 <article class="journey">
     <header class="journey-hero container">
-        <p class="journey-eyebrow">Denlie Design / A product in the making / 2020–2026</p>
-        <h1>Two questions.<br>One <em>Denlie.</em></h1>
+        <p class="journey-eyebrow">Denlie Design / The story behind Denlie / 2020–2026</p>
+        <h1>The story behind <em>Denlie.</em></h1>
         <div class="journey-intro">
             <p>“What level is my child?”<br>“Which classes work for our family?”</p>
             <div><p>I built tools to answer each question for real dance studios. Over years of feedback, those projects grew together—from a simple private placement page into a connected class-finding experience.</p><a href="#origins" class="journey-text-link">Follow the story <span aria-hidden="true">↓</span></a></div>
         </div>
-        <dl class="journey-meta"><div><dt>Created by</dt><dd>Dennis Williams II</dd></div><div><dt>My role</dt><dd>Development, interface design & ongoing iteration</dd></div><div><dt>Built with</dt><dd>PHP / Laravel · Vue in Denlie Platform</dd></div></dl>
+        <dl class="journey-meta"><div><dt>Created by</dt><dd>Dennis Williams II</dd></div><div><dt>My role</dt><dd>Development, interface design & ongoing iteration</dd></div><div><dt>Built with</dt><dd>PHP / Laravel · Vue in Denlie</dd></div></dl>
     </header>
 
     <section class="journey-map container" aria-label="How the projects connect">
@@ -24,7 +24,7 @@
         <div class="journey-join" aria-hidden="true"></div>
         <a href="#mdu-levels" class="journey-map-merge"><small>THE IDEAS MEET</small><strong>MDU Levels</strong><span>Placement + the actual class schedule</span></a>
         <div class="journey-stem" aria-hidden="true"></div>
-        <a href="#denlie-platform" class="journey-map-final"><strong>Denlie Platform</strong><span>A personalized studio website, built around the family</span><span aria-hidden="true">↗</span></a>
+        <a href="#denlie-platform" class="journey-map-final"><strong>Denlie</strong><span>A personalized studio website, built around the family</span><span aria-hidden="true">↗</span></a>
     </section>
 
     <section class="container journey-section" id="origins">
@@ -76,7 +76,7 @@
                         <li><time datetime="2026-02-23">February 2026</time><span>Changed uploads to replace the previous schedule, preventing removed classes from lingering in search results.</span></li>
                     </ol>
                     <p class="journey-takeaway"><strong>The idea that carried forward</strong>Useful results depend on a schedule that stays accurate as the studio changes.</p>
-                    <a class="journey-text-link" href="/family-flex-scheduler">More about Family Flex ↗</a>
+
                 </section>
             </div>
         </div>
@@ -97,14 +97,13 @@
     <section class="container journey-section" id="denlie-platform">
         <span id="class-match" aria-hidden="true"></span>
         <p class="journey-eyebrow">03 / The next step · 2026</p>
-        <div class="journey-split"><h2>Denlie Platform.<br>The whole experience,<br><em>connected.</em></h2><div><p>Denlie Platform takes those lessons beyond a standalone tool. The studio website, seasonal schedule, student placements, and family preferences become parts of the same experience.</p><p>New families explore classes by age, interest, and availability. Returning families bring their placement context. Both can build a class plan and follow through to the studio’s existing registration system.</p><p>Developed under the working name Class Match, the project became the foundation for Denlie Platform. By August 2026, I was sharing working walkthroughs with MDU: a studio-branded site with schedule-driven recommendations and content that could adapt to new and returning families.</p></div></div>
-        <x-project-media device="laptop" image="/images/denlie/25-class-finder-desktop.webp" alt="Denlie Platform’s class finder alongside My Class Plan" caption="Denlie Platform development preview: discovery and planning together." />
+        <div class="journey-split"><h2>Denlie.<br>The whole experience,<br><em>connected.</em></h2><div><p>The Denlie Studio Enrollment System takes those lessons beyond a standalone tool. The studio website, seasonal schedule, student placements, and family preferences become parts of the same experience.</p><p>New families explore classes by age, interest, and availability. Returning families bring their placement context. Both can build a class plan and follow through to the studio’s existing registration system.</p><p>Developed under the working name Class Match, the project became the foundation for Denlie. By August 2026, I was sharing working walkthroughs with MDU: a studio-branded site with schedule-driven recommendations and content that could adapt to new and returning families.</p></div></div>
+        <x-project-media device="laptop" image="/images/denlie/25-class-finder-desktop.webp" alt="Denlie Class Finder alongside My Class Plan" caption="Denlie Class Finder alongside the family’s saved selections." />
         <div class="journey-principles"><div><span>01</span><h3>Personal to the family.</h3><p>Carry forward the privacy and placement context of the original MDU tool.</p></div><div><span>02</span><h3>Practical for their week.</h3><p>Bring Family Flex’s filtering and favorites into a class plan families can keep.</p></div><div><span>03</span><h3>Manageable for the studio.</h3><p>Review schedule imports, organize seasons, and see which classes families are considering.</p></div></div>
-        <details class="journey-details"><summary>See the studio side of Denlie Platform <span aria-hidden="true">+</span></summary><div class="journey-admin"><figure class="journey-screen"><img src="/images/denlie/17-schedule-imports.webp" width="1425" height="990" alt="Denlie Platform schedule import history with validation and publishing status" loading="lazy"><figcaption>Review imports before publishing a new schedule.</figcaption></figure><figure class="journey-screen"><img src="/images/denlie/07-interest-analytics.webp" width="1425" height="990" alt="Denlie Platform example interest analytics for submitted class plans" loading="lazy"><figcaption>Understand class-plan interest. These signals are separate from confirmed registrations.</figcaption></figure></div></details>
-        <a href="{{ route('denlie.platform') }}" class="denlie-button soft-gold-bg deep-charcoal">Explore the Denlie Platform preview →</a>
+        <details class="journey-details"><summary>See the studio side of Denlie <span aria-hidden="true">+</span></summary><div class="journey-admin"><figure class="journey-screen"><img src="/images/denlie/17-schedule-imports.webp" width="1425" height="990" alt="Denlie schedule import history with validation and publishing status" loading="lazy"><figcaption>Review imports before publishing a new schedule.</figcaption></figure><figure class="journey-screen"><img src="/images/denlie/07-interest-analytics.webp" width="1425" height="990" alt="Denlie example interest analytics for submitted class plans" loading="lazy"><figcaption>Understand class-plan interest. These signals are separate from confirmed registrations.</figcaption></figure></div></details>
+        <a href="{{ route('denlie.platform') }}" class="denlie-button soft-gold-bg deep-charcoal">Explore Denlie →</a>
     </section>
 
-    <section class="journey-ending" id="studio-interest"><div class="container journey-split"><div><p class="journey-eyebrow">The thread through it all</p><h2>Built around real questions.<br>Refined through real use.</h2></div><div><p>I’m a developer and dance educator. These projects grew from working with studio teams, listening to families, and improving the tools each season. That experience is the foundation of Denlie Platform—and the direction I’m taking Denlie.</p><a href="mailto:customdenlie@gmail.com" class="denlie-button soft-gold-bg deep-charcoal">Let’s talk about your project ↗</a></div></div></section>
-    <div class="container journey-provenance"><p>Timeline reconstructed from project correspondence and development history. Dates distinguish early requests, review versions, and subsequent releases. Product screenshots show the versions noted in their captions.</p></div>
+    <section class="journey-ending" id="studio-interest"><div class="container journey-split"><div><p class="journey-eyebrow">The thread through it all</p><h2>Built around real questions.<br>Refined through real use.</h2></div><div><p>I’m a developer and dance educator. These projects grew from working with studio teams, listening to families, and improving the tools each season. That experience is the foundation of Denlie.</p>@include('_denlie-contact')</div></div></section>
 </article>
 @endsection

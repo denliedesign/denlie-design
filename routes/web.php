@@ -24,13 +24,12 @@ Route::get('/', function () {
 Route::view('/platform', 'denlie')->name('denlie.platform');
 Route::redirect('/preview/denlie-7f3b9c', '/platform', 301)->name('denlie.preview');
 
-Route::view('/custom-websites', 'custom-websites')->name('custom-websites');
+Route::view('/testimonials', 'testimonials')->name('testimonials');
+Route::redirect('/custom-websites', '/testimonials', 301)->name('custom-websites');
 Route::view('/portfolio/denlie', 'class-match-journey')->name('portfolio.denlie');
 Route::redirect('/portfolio/class-match', '/portfolio/denlie', 301)->name('portfolio.class-match');
 
-Route::get('mt', function () {
-    return view('mt');
-});
+Route::redirect('/mt', '/platform', 301);
 
 Route::post('mt/interest', function () {
     $data = request()->validate([
@@ -72,57 +71,21 @@ Route::post('mt/interest', function () {
 Route::get('academy', function () {
     return view('academy');
 });
-Route::get('denlie-bundle', function () {
-    return view('denlie-bundle');
-});
-Route::get('custom-denlie', function () {
-    return view('custom-denlie');
-});
-Route::get('dance-studio-software', function () {
-    return view('dance-studio-software');
-});
-Route::get('dance-web-design', function () {
-    return view('dance-web-design');
-});
-Route::get('dance-studio-website-design', function () {
-    return view('dance-studio-website-design');
-});
 
-Route::get('licensed-design', function () {return view('licensed-design');});
-Route::get('custom-design', function () {return view('custom-design');});
-Route::get('licensed-refresh', function () {return view('licensed-refresh');});
-Route::get('custom-refresh', function () {return view('custom-refresh');});
-Route::get('online-sales', function () {return view('online-sales');});
-//Route::get('branding', function () {return view('branding');});
-Route::get('custom-solutions', function () {return view('custom-solutions');});
-Route::get('sitemaster-cms', function () {return view('sitemaster-cms');});
-Route::get('animation', function () {return view('animation');});
-Route::get('password-page', function () {return view('password-page');});
-Route::get('additional-page', function () {return view('additional-page');});
-Route::get('additional-form', function () {return view('additional-form');});
-Route::get('additional-hour', function () {return view('additional-hour');});
-Route::get('promo-feed', function () {return view('promo-feed');});
-Route::get('blog', function () {return view('blog');});
-Route::get('newsletter', function () {return view('newsletter');});
-Route::get('recital-hub', function () {return view('recital-hub');});
-Route::get('engageplus', function () {return view('engageplus');});
-Route::get('family-flex-scheduler', function () {return view('family-flex-scheduler');});
-Route::get('ascension-level-placement', function () {return view('ascension-level-placement');});
-
-Route::get('hosting-and-maintenance', function () {return view('hosting-and-maintenance');});
-Route::get('seo', function () {return view('seo');});
-Route::get('blog-writing', function () {return view('blog-writing');});
-Route::get('email-marketing-suite', function () {return view('email-marketing-suite');});
-Route::get('email-marketing-optimization', function () {return view('email-marketing-optimization');});
-Route::get('chat', function () {return view('chat');});
-Route::get('additional-professional-email', function () {return view('additional-professional-email');});
-Route::get('ppc', function () {return view('ppc');});
-Route::get('social-media', function () {return view('social-media');});
-
-
-Route::get('start-your-journey', function () {return view('start-your-journey');});
-Route::get('subscriptions', function () {return view('subscriptions');});
-
+// Keep former public service URLs useful for visitors with older links.
+foreach ([
+    'denlie-bundle', 'custom-denlie', 'dance-studio-software',
+    'dance-web-design', 'dance-studio-website-design', 'licensed-design', 'custom-design',
+    'licensed-refresh', 'custom-refresh', 'online-sales', 'custom-solutions',
+    'sitemaster-cms', 'animation', 'password-page', 'additional-page',
+    'additional-form', 'additional-hour', 'promo-feed', 'blog',
+    'newsletter', 'recital-hub', 'engageplus', 'family-flex-scheduler',
+    'ascension-level-placement', 'hosting-and-maintenance', 'seo', 'blog-writing',
+    'email-marketing-suite', 'email-marketing-optimization', 'chat', 'additional-professional-email',
+    'ppc', 'social-media', 'start-your-journey', 'subscriptions',
+] as $formerPage) {
+    Route::redirect('/' . $formerPage, '/platform', 301);
+}
 
 //Route::get('/success', [PurchaseController::class, 'index'])->middleware('auth');
 Route::get('/dashboard', [PurchaseController::class, 'index'])->middleware('auth');

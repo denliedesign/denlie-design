@@ -349,7 +349,7 @@
 .journey-hero {
     padding-top:35px}
 .journey h1 {
-    font-size:3.6rem}
+    font-size:clamp(2.5rem,9vw,3.6rem)}
 .journey-intro,.journey-split,.journey-lanes,.journey-product-pair,.journey-admin,.journey-principles {
     grid-template-columns:1fr;
     gap:24px}
@@ -360,9 +360,9 @@
 .journey-map-lane strong {
     font-size:1.15rem}
 .journey-map-lane small {
-    font-size:.71rem}
+    font-size:.85rem}
 .journey-map-lane>span:first-child {
-    font-size:.55rem;
+    font-size:.75rem;
     letter-spacing:.04em}
 .journey-map-final {
     flex-wrap:wrap;
@@ -397,6 +397,9 @@
     padding-bottom:20px}
 .journey-phone>a {
     max-height:400px}
+}
+@media(max-width:479px) {
+    .journey-map-lanes { grid-template-columns:1fr; }
 }
 @media(prefers-reduced-motion:reduce) {
     html {

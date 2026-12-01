@@ -61,3 +61,16 @@ a:focus-visible { outline: 3px solid #1F2A44; outline-offset: 5px; }
     .denlie-hero .mt-hero-copy p { line-height: 1.2; }
     footer { overflow-wrap: anywhere; }
 }
+
+.font-md { font-size: clamp(1.0625rem, 1.4vw, 1.25rem); line-height: 1.55; }
+.font-lg { font-size: clamp(1.5rem, 3vw, 2.5rem); }
+.font-xl { font-size: clamp(2rem, 4vw, 3.5rem); }
+.denlie-product-hero > *, .denlie-feature-copy { min-width: 0; }
+.denlie-global-links a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 575.98px) {
+    .denlie-global-nav { gap: 2px; padding-block: 8px; }
+    .denlie-global-logo img { width: 134px; height: 50px; }
+    .denlie-global-links { gap: 0 12px; }
+    .denlie-global-links a { font-size: 14px; }
+    .denlie-global-links .denlie-contact-link { padding-inline: 12px; }
+}
