@@ -4,6 +4,6 @@
         <a href="{{ route('denlie.platform') }}" @if(request()->routeIs('denlie.platform')) aria-current="page" @endif>How Denlie works</a>
         <a href="{{ route('testimonials') }}" @if(request()->routeIs('testimonials')) aria-current="page" @endif>Testimonials</a>
         <a href="{{ route('portfolio.denlie') }}" @if(request()->routeIs('portfolio.denlie')) aria-current="page" @endif>Our story</a>
-        <a href="mailto:customdenlie@gmail.com" class="denlie-contact-link">Email Dennis</a>
+        <a href="mailto:customdenlie@gmail.com" class="denlie-contact-link">Email us</a>
     </div>
 </nav>
