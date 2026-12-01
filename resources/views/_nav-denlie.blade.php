@@ -1,1 +1,12 @@
-PG5hdiBjbGFzcz0iZGVubGllLWdsb2JhbC1uYXYgY29udGFpbmVyIiBhcmlhLWxhYmVsPSJNYWluIG5hdmlnYXRpb24iPgogICAgPGEgaHJlZj0ie3sgcm91dGUoJ2hvbWUnKSB9fSIgY2xhc3M9ImRlbmxpZS1nbG9iYWwtbG9nbyIgYXJpYS1sYWJlbD0iRGVubGllIGhvbWUiPjxpbWcgc3JjPSIvaW1hZ2VzL2RlbmxpZS1sb2dvLXN1cGVyLWNyb3BwZWQucG5nIiBhbHQ9IkRlbmxpZSIgd2lkdGg9IjE3MCIgaGVpZ2h0PSI2NCI+PC9hPgogICAgPGRpdiBjbGFzcz0iZGVubGllLWdsb2JhbC1saW5rcyI+CiAgICAgICAgPGEgaHJlZj0ie3sgcm91dGUoJ2RlbmxpZS5wbGF0Zm9ybScpIH19IiBAaWYocmVxdWVzdCgpLT5yb3V0ZUlzKCdkZW5saWUucGxhdGZvcm0nKSkgYXJpYS1jdXJyZW50PSJwYWdlIiBAZW5kaWY+SG93IERlbmxpZSB3b3JrczwvYT4KICAgICAgICA8YSBocmVmPSJ7eyByb3V0ZSgndGVzdGltb25pYWxzJykgfX0iIEBpZihyZXF1ZXN0KCktPnJvdXRlSXMoJ3Rlc3RpbW9uaWFscycpKSBhcmlhLWN1cnJlbnQ9InBhZ2UiIEBlbmRpZj5UZXN0aW1vbmlhbHM8L2E+CiAgICAgICAgPGEgaHJlZj0ie3sgcm91dGUoJ3BvcnRmb2xpby5kZW5saWUnKSB9fSIgQGlmKHJlcXVlc3QoKS0+cm91dGVJcygncG9ydGZvbGlvLmRlbmxpZScpKSBhcmlhLWN1cnJlbnQ9InBhZ2UiIEBlbmRpZj5PdXIgc3Rvcnk8L2E+CiAgICAgICAgPGRpdiBjbGFzcz0iZC1mbGV4IGFsaWduLWl0ZW1zLWNlbnRlciBnYXAtMyI+CiAgICAgICAgICAgIDxhIGhyZWY9Im1haWx0bzpjdXN0b21kZW5saWVAZ21haWwuY29tIj5FbWFpbCB1czwvYT4KICAgICAgICAgICAgPGEgaHJlZj0iaHR0cHM6Ly9jYWxlbmRhci5hcHAuZ29vZ2xlL1VaTjR2dndVNmQ3RFpBREg3IiBjbGFzcz0iZGVubGllLWNvbnRhY3QtbGluayI+Qm9vayBhIGNhbGw8L2E+CiAgICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KPC9uYXY+Cg==
+<nav class="denlie-global-nav container" aria-label="Main navigation">
+    <a href="{{ route('home') }}" class="denlie-global-logo" aria-label="Denlie home"><img src="/images/denlie-logo-super-cropped.png" alt="Denlie" width="170" height="64"></a>
+    <div class="denlie-global-links">
+        <a href="{{ route('denlie.platform') }}" @if(request()->routeIs('denlie.platform')) aria-current="page" @endif>How Denlie works</a>
+        <a href="{{ route('testimonials') }}" @if(request()->routeIs('testimonials')) aria-current="page" @endif>Testimonials</a>
+        <a href="{{ route('portfolio.denlie') }}" @if(request()->routeIs('portfolio.denlie')) aria-current="page" @endif>Our story</a>
+        <div class="d-flex align-items-center gap-3">
+            <a href="mailto:customdenlie@gmail.com">Email us</a>
+            <a href="https://calendar.app.google/UZN4vvwU6d7DZADH7" class="denlie-contact-link">Book a call</a>
+        </div>
+    </div>
+</nav>

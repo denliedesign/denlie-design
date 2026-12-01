@@ -1,1 +1,58 @@
-PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9Int7IHN0cl9yZXBsYWNlKCdfJywgJy0nLCBhcHAoKS0+Z2V0TG9jYWxlKCkpIH19Ij4KPGhlYWQ+CiAgICA8bWV0YSBjaGFyc2V0PSJ1dGYtOCI+CiAgICA8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiPgogICAgPG1ldGEgbmFtZT0iY3NyZi10b2tlbiIgY29udGVudD0ie3sgY3NyZl90b2tlbigpIH19Ij4KICAgIDxtZXRhIG5hbWU9ImRlc2NyaXB0aW9uIiBjb250ZW50PSJAeWllbGQoJ2Rlc2NyaXB0aW9uJywgJ0EgcGVyc29uYWxpemVkIHdlYnNpdGUgZm9yIHlvdXIgZGFuY2Ugc3R1ZGlvLiBIZWxwIG5ldyBhbmQgcmV0dXJuaW5nIGZhbWlsaWVzIGZpbmQgdGhlIHJpZ2h0IGNsYXNzZXMgd2l0aCBEZW5saWUuJykiPgogICAgPG1ldGEgcHJvcGVydHk9Im9nOnRpdGxlIiBjb250ZW50PSJAeWllbGQoJ3RpdGxlJywgJ0RlbmxpZSB8IFBlcnNvbmFsaXplZCBEYW5jZSBTdHVkaW8gV2Vic2l0ZXMnKSI+CiAgICA8bWV0YSBwcm9wZXJ0eT0ib2c6ZGVzY3JpcHRpb24iIGNvbnRlbnQ9IkB5aWVsZCgnZGVzY3JpcHRpb24nLCAnQSBwZXJzb25hbGl6ZWQgd2Vic2l0ZSBmb3IgeW91ciBkYW5jZSBzdHVkaW8uIEhlbHAgbmV3IGFuZCByZXR1cm5pbmcgZmFtaWxpZXMgZmluZCB0aGUgcmlnaHQgY2xhc3NlcyB3aXRoIERlbmxpZS4nKSI+CiAgICA8bWV0YSBwcm9wZXJ0eT0ib2c6aW1hZ2UiIGNvbnRlbnQ9Imh0dHBzOi8vZGVubGllZGVzaWduLmNvbS9pbWFnZXMvbWR1LXNjcmVlbi5wbmciPgogICAgPG1ldGEgcHJvcGVydHk9Im9nOnVybCIgY29udGVudD0ie3sgdXJsKCktPmN1cnJlbnQoKSB9fSI+CgogICAgPHRpdGxlPkB5aWVsZCgndGl0bGUnLCAnRGVubGllIHwgUGVyc29uYWxpemVkIERhbmNlIFN0dWRpbyBXZWJzaXRlcycpPC90aXRsZT4KCiAgICA8bGluayBocmVmPSJ7eyBhc3NldCgnL2Nzcy9zdHlsZS1tdC5jc3MnKSB9fSIgcmVsPSJzdHlsZXNoZWV0Ij4KICAgIEB2aXRlKCdyZXNvdXJjZXMvanMvbXQtaW50ZXJlc3QuanMnKQogICAgPGxpbmsgaHJlZj0iaHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L25wbS9ib290c3RyYXBANS4zLjMvZGlzdC9jc3MvYm9vdHN0cmFwLm1pbi5jc3MiIHJlbD0ic3R5bGVzaGVldCIgaW50ZWdyaXR5PSJzaGEzODQtUVdUS1p5anBQRWpJU3Y1V2FSVTlPRmVScG9rNlljdG5ZbURyNXBObHlUMmJSalhoMEpNaGpZNmhXK0FMRXdJSCIgY3Jvc3NvcmlnaW49ImFub255bW91cyI+CiAgICA8c3R5bGU+CiAgICAgICAgQGltcG9ydCB1cmwoJ2h0dHBzOi8vZm9udHMuZ29vZ2xlYXBpcy5jb20vY3NzMj9mYW1pbHk9TGF0bzppdGFsLHdnaHRAMCwxMDA7MCwzMDA7MCw0MDA7MCw3MDA7MCw5MDA7MSwxMDA7MSwzMDA7MSw0MDA7MSw3MDA7MSw5MDAmZmFtaWx5PVBsYXlmYWlyK0Rpc3BsYXk6aXRhbCx3Z2h0QDAsNDAwLi45MDA7MSw0MDAuLjkwMCZkaXNwbGF5PXN3YXAnKTsKICAgIDwvc3R5bGU+CgogICAgPHNjcmlwdCBzcmM9Imh0dHBzOi8vanMuc3RyaXBlLmNvbS92My8iPjwvc2NyaXB0PiA8IS0tIEluY2x1ZGUgU3RyaXBlLmpzIGxpYnJhcnkgLS0+CiAgICA8IS0tIEdsb2JhbCBzaXRlIHRhZyAoZ3RhZy5qcykgLSBHb29nbGUgQW5hbHl0aWNzIC0tPgogICAgPHNjcmlwdCBhc3luYyBzcmM9Imh0dHBzOi8vd3d3Lmdvb2dsZXRhZ21hbmFnZXIuY29tL2d0YWcvanM/aWQ9VUEtMTM0NTg5NDAzLTEiPjwvc2NyaXB0PgogICAgPHNjcmlwdD4KICAgICAgICB3aW5kb3cuZGF0YUxheWVyID0gd2luZG93LmRhdGFMYXllciB8fCBbXTsKICAgICAgICBmdW5jdGlvbiBndGFnKCl7ZGF0YUxheWVyLnB1c2goYXJndW1lbnRzKTt9CiAgICAgICAgZ3RhZygnanMnLCBuZXcgRGF0ZSgpKTsKCiAgICAgICAgZ3RhZygnY29uZmlnJywgJ1VBLTEzNDU4OTQwMy0xJyk7CiAgICA8L3NjcmlwdD4KCjxsaW5rIGhyZWY9Int7IGFzc2V0KCcvY3NzL2RlbmxpZS5jc3MnKSB9fSIgcmVsPSJzdHlsZXNoZWV0Ij4KPGxpbmsgaHJlZj0ie3sgYXNzZXQoJy9jc3MvY2xhc3MtbWF0Y2gtam91cm5leS5jc3MnKSB9fSIgcmVsPSJzdHlsZXNoZWV0Ij4KQHN0YWNrKCdzdHlsZXMnKQo8bGluayBocmVmPSJ7eyBhc3NldCgnL2Nzcy9wcm9qZWN0LW1lZGlhLmNzcycpIH19IiByZWw9InN0eWxlc2hlZXQiPgo8L2hlYWQ+Cjxib2R5PgoKQGluY2x1ZGUoJ19uYXYtZGVubGllJykKCnt7LS0gICAgQGlmKHNlc3Npb24oKS0+aGFzKCdtZXNzYWdlJykpLS19fQp7ey0tICAgICAgICA8aDIgY2xhc3M9ImZvbnRzLWRhbmNpbmcgY29sb3ItY29yYWwgdGV4dC1jZW50ZXIiPlN1Y2Nlc3MhPC9oMj4tLX19Cnt7LS0gICAgICAgIDxwPnt7IHNlc3Npb24oKS0+Z2V0KCdtZXNzYWdlJykgfX08L3A+LS19fQp7ey0tICAgIEBlbmRpZi0tfX0KCjxtYWluPkB5aWVsZCgnY29udGVudCcpPC9tYWluPgpAaW5jbHVkZSgnX2Zvb3Rlci1kZW5saWUnKQoKPHNjcmlwdCBzcmM9Imh0dHBzOi8vY2RuLmpzZGVsaXZyLm5ldC9ucG0vZ3NhcEAzLjE0LjIvZGlzdC9nc2FwLm1pbi5qcyI+PC9zY3JpcHQ+CjxzY3JpcHQgc3JjPSJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvbnBtL2dzYXBAMy4xNC4yL2Rpc3QvU2Nyb2xsVHJpZ2dlci5taW4uanMiPjwvc2NyaXB0Pgo8c2NyaXB0IHR5cGU9Im1vZHVsZSIgc3JjPSJodHRwczovL3VucGtnLmNvbS9pb25pY29uc0A3LjEuMC9kaXN0L2lvbmljb25zL2lvbmljb25zLmVzbS5qcyI+PC9zY3JpcHQ+CjxzY3JpcHQgbm9tb2R1bGUgc3JjPSJodHRwczovL3VucGtnLmNvbS9pb25pY29uc0A3LjEuMC9kaXN0L2lvbmljb25zL2lvbmljb25zLmpzIj48L3NjcmlwdD4KPHNjcmlwdCBzcmM9Imh0dHBzOi8vY2RuLmpzZGVsaXZyLm5ldC9ucG0vYm9vdHN0cmFwQDUuMy4zL2Rpc3QvanMvYm9vdHN0cmFwLmJ1bmRsZS5taW4uanMiIGludGVncml0eT0ic2hhMzg0LVl2cGNyWWYwdFkzbEhCNjBOTmttWGM1czlmRFZaTEVTYUFBNTVORHpPeGh5OUdrY0lkc2xLMWVON042akllSHoiIGNyb3Nzb3JpZ2luPSJhbm9ueW1vdXMiPjwvc2NyaXB0Pgo8c2NyaXB0IHNyYz0iL2pzL2RlbmxpZS5qcyI+PC9zY3JpcHQ+CjwvYm9keT4KPC9odG1sPgoK
+<!DOCTYPE html>
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+    <meta name="description" content="@yield('description', 'A personalized website for your dance studio. Help new and returning families find the right classes with Denlie.')">
+    <meta property="og:title" content="@yield('title', 'Denlie | Personalized Dance Studio Websites')">
+    <meta property="og:description" content="@yield('description', 'A personalized website for your dance studio. Help new and returning families find the right classes with Denlie.')">
+    <meta property="og:image" content="https://denliedesign.com/images/mdu-screen.png">
+    <meta property="og:url" content="{{ url()->current() }}">
+
+    <title>@yield('title', 'Denlie | Personalized Dance Studio Websites')</title>
+
+    <link href="{{ asset('/css/style-mt.css') }}" rel="stylesheet">
+    @vite('resources/js/mt-interest.js')
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+    </style>
+
+    <script src="https://js.stripe.com/v3/"></script> <!-- Include Stripe.js library -->
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-134589403-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'UA-134589403-1');
+    </script>
+
+<link href="{{ asset('/css/denlie.css') }}" rel="stylesheet">
+<link href="{{ asset('/css/class-match-journey.css') }}" rel="stylesheet">
+@stack('styles')
+<link href="{{ asset('/css/project-media.css') }}" rel="stylesheet">
+</head>
+<body>
+
+@include('_nav-denlie')
+
+{{--    @if(session()->has('message'))--}}
+{{--        <h2 class="fonts-dancing color-coral text-center">Success!</h2>--}}
+{{--        <p>{{ session()->get('message') }}</p>--}}
+{{--    @endif--}}
+
+<main>@yield('content')</main>
+@include('_footer-denlie')
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="/js/denlie.js"></script>
+</body>
+</html>
+

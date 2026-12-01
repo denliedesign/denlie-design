@@ -1,1 +1,4 @@
-PGRpdiBjbGFzcz0iZC1mbGV4IGZsZXgtd3JhcCBnYXAtMyI+CiAgICA8YSBocmVmPSJtYWlsdG86Y3VzdG9tZGVubGllQGdtYWlsLmNvbSIgY2xhc3M9ImRlbmxpZS1idXR0b24gc29mdC1nb2xkLWJnIGRlZXAtY2hhcmNvYWwgZm9udC1zbSI+RW1haWwgdXM8L2E+CiAgICA8YSBocmVmPSJodHRwczovL2NhbGVuZGFyLmFwcC5nb29nbGUvVVpONHZ2d1U2ZDdEWkFESDciIGNsYXNzPSJkZW5saWUtYnV0dG9uIGRlZXAtbmF2eS1iZyBzb2Z0LXdoaXRlIGZvbnQtc20iPkJvb2sgYSBjYWxsIHdpdGggdXM8L2E+CjwvZGl2Pgo=
+<div class="d-flex flex-wrap gap-3">
+    <a href="mailto:customdenlie@gmail.com" class="denlie-button soft-gold-bg deep-charcoal font-sm">Email us</a>
+    <a href="https://calendar.app.google/UZN4vvwU6d7DZADH7" class="denlie-button deep-navy-bg soft-white font-sm">Book a call with us</a>
+</div>

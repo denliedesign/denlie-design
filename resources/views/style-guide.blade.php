@@ -1,1 +1,234 @@
-QGV4dGVuZHMoJ2xheW91dHMuZGVubGllJykKQHNlY3Rpb24oJ3RpdGxlJywgJ1N0eWxlIEd1aWRlIHwgRGVubGllIERlc2lnbicpCkBzZWN0aW9uKCdkZXNjcmlwdGlvbicsICdMb2NhbC1vbmx5IHJlZmVyZW5jZSBmb3IgdGhlIERlbmxpZSBEZXNpZ24gYnJhbmQ6IGNvbG9yLCB0eXBlLCB2b2ljZSwgYW5kIHNoYXJlZCBjb21wb25lbnRzLicpCkBwdXNoKCdzdHlsZXMnKQogICAgPG1ldGEgbmFtZT0icm9ib3RzIiBjb250ZW50PSJub2luZGV4Ij4KICAgIDxsaW5rIHJlbD0ic3R5bGVzaGVldCIgaHJlZj0ie3sgYXNzZXQoJ2Nzcy9zdHlsZS1ndWlkZS5jc3MnKSB9fSI+CkBlbmRwdXNoCkBwaHAKICAgICRjb3JlID0gWwogICAgICAgIFsnRGVlcCBOYXZ5JywgJyMxRjJBNDQnLCAnSW5rLiBIZWFkaW5ncywgYm9keSB0ZXh0LCBkYXJrIGJhbmRzLCB0aGUgZmluYWwgc3RlcCBpbiBhIHNlcXVlbmNlLicsICdkZWVwLW5hdnknXSwKICAgICAgICBbJ1BhcGVyJywgJyNGQUY4RjQnLCAnRGVmYXVsdCBwYWdlIGJhY2tncm91bmQuIFdhcm1lciB0aGFuIHB1cmUgd2hpdGUuJywgbnVsbF0sCiAgICAgICAgWydTb2Z0IEdvbGQnLCAnI0M5QTk2RScsICdQcmltYXJ5IGJ1dHRvbnMsIG51bWVyYWwgdW5kZXJsaW5lcywgcHJlbWl1bSBhY2NlbnRzLiBOZXZlciBib2R5IHRleHQuJywgJ3NvZnQtZ29sZCddLAogICAgICAgIFsnRGVlcCBDaGFyY29hbCcsICcjMUExQTFBJywgJ1RleHQgb24gZ29sZCBidXR0b25zLicsICdkZWVwLWNoYXJjb2FsJ10sCiAgICAgICAgWydTb2Z0IFdoaXRlJywgJyNGQUZBRkEnLCAnVGV4dCBvbiBuYXZ5LicsICdzb2Z0LXdoaXRlJ10sCiAgICAgICAgWydNdXRlZCcsICcjNTY1RDY4JywgJ0V5ZWJyb3dzLCBjYXB0aW9ucywgbWV0YSBsYWJlbHMsIHNtYWxsIHByaW50LicsIG51bGxdLAogICAgXTsKICAgICRzdG9yeSA9IFsKICAgICAgICBbJ1Jvc2UnLCAnI0I0NjY3MicsICdQbGFjZW1lbnQgcGF0aC4gTGFuZSBydWxlcywgdGltZWxpbmUgZG90cywgd29ya2Zsb3cgYXJyb3dzLicsICcjRjFFNEU1J10sCiAgICAgICAgWydFbXBoYXNpcyBSb3NlJywgJyM5MzYwNkEnLCAnSXRhbGljIGhlYWRpbmcgYWNjZW50cyBhbmQgZm9jdXMgcmluZ3MuJywgbnVsbF0sCiAgICAgICAgWydTbGF0ZSBCbHVlJywgJyM0QzcxODAnLCAnU2NoZWR1bGluZyBwYXRoLiBMYW5lIHJ1bGVzLCBkYXRlcywgZG90cy4nLCAnI0U1RURFRSddLAogICAgICAgIFsnU2FuZCcsICcjRUVFNUQ4JywgJ0NvbnZlcmdlbmNlIHNlY3Rpb25zIHdoZXJlIHR3byBpZGVhcyBtZWV0LicsICcjRTlEREM4J10sCiAgICAgICAgWydCcm9uemUnLCAnIzc2NjA0NCcsICdJdGFsaWMgYWNjZW50cyBvbiBzYW5kLicsIG51bGxdLAogICAgICAgIFsnUGFsZSBHb2xkJywgJyNERUM0OUEnLCAnRXllYnJvd3MgYW5kIGFycm93cyBvbiBuYXZ5LicsIG51bGxdLAogICAgICAgIFsnQmx1c2ggUGluaycsICcjRThDN0M4JywgJ0xlZ2FjeSBtYXJrZXRpbmcgc2VjdGlvbnMgYW5kIHRoZSBzaG9ydCBkaXZpZGVyIGxpbmUuJywgbnVsbF0sCiAgICBdOwpAZW5kcGhwCkBzZWN0aW9uKCdjb250ZW50JykKPGFydGljbGUgY2xhc3M9ImpvdXJuZXkiPgogICAgPGhlYWRlciBjbGFzcz0iam91cm5leS1oZXJvIGNvbnRhaW5lciI+CiAgICAgICAgPHAgY2xhc3M9ImpvdXJuZXktZXllYnJvdyI+RGVubGllIERlc2lnbiAvIEJyYW5kIHJlZmVyZW5jZSAvIExvY2FsIG9ubHk8L3A+CiAgICAgICAgPGgxPlRoZSBEZW5saWUgPGVtPnN0eWxlIGd1aWRlLjwvZW0+PC9oMT4KICAgICAgICA8ZGl2IGNsYXNzPSJqb3VybmV5LWludHJvIj4KICAgICAgICAgICAgPHA+UXVpZXQgcGFwZXIsIGRlZXAgbmF2eSwgYSB0b3VjaCBvZiBnb2xkLjxicj5FZGl0b3JpYWwsIHBlcnNvbmFsLCBhbmQgdHJ1ZS48L3A+CiAgICAgICAgICAgIDxkaXY+CiAgICAgICAgICAgICAgICA8cD5FdmVyeSBjb2xvciwgdHlwZSBzdHlsZSwgYW5kIHNoYXJlZCBjb21wb25lbnQgdXNlZCBvbiBkZW5saWVkZXNpZ24uY29tLCByZW5kZXJlZCB3aXRoIHRoZSBsaXZlIHN0eWxlc2hlZXRzLiBXaGVuIHBhZ2VzIGRpc2FncmVlLCA8YSBjbGFzcz0iam91cm5leS10ZXh0LWxpbmsiIGhyZWY9Int7IHJvdXRlKCdwb3J0Zm9saW8uZGVubGllJykgfX0iPk91ciBzdG9yeTwvYT4gaXMgdGhlIHJlZmVyZW5jZS48L3A+CiAgICAgICAgICAgICAgICA8bmF2IGNsYXNzPSJndWlkZS10b2MiIGFyaWEtbGFiZWw9IlN0eWxlIGd1aWRlIHNlY3Rpb25zIj4KICAgICAgICAgICAgICAgICAgICA8YSBocmVmPSIjdm9pY2UiPlZvaWNlPC9hPjxhIGhyZWY9IiNsb2dvIj5Mb2dvPC9hPjxhIGhyZWY9IiNjb2xvciI+Q29sb3I8L2E+PGEgaHJlZj0iI3R5cGUiPlR5cGU8L2E+PGEgaHJlZj0iI2FjdGlvbnMiPkFjdGlvbnM8L2E+PGEgaHJlZj0iI3N0b3J5Ij5TdG9yeSBjb21wb25lbnRzPC9hPjxhIGhyZWY9IiNtZWRpYSI+TWVkaWE8L2E+PGEgaHJlZj0iI2xheW91dCI+TGF5b3V0PC9hPgogICAgICAgICAgICAgICAgPC9uYXY+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICAgIDxkbCBjbGFzcz0iam91cm5leS1tZXRhIj48ZGl2PjxkdD5CcmFuZDwvZHQ+PGRkPkRlbmxpZSBEZXNpZ24gwrcgRGVubGllIHBsYXRmb3JtPC9kZD48L2Rpdj48ZGl2PjxkdD5TdHlsZXNoZWV0czwvZHQ+PGRkPnN0eWxlLW10LmNzcyDCtyBkZW5saWUuY3NzIMK3IGNsYXNzLW1hdGNoLWpvdXJuZXkuY3NzIMK3IHByb2plY3QtbWVkaWEuY3NzPC9kZD48L2Rpdj48ZGl2PjxkdD5Gb250czwvZHQ+PGRkPlBsYXlmYWlyIERpc3BsYXkgwrcgTGF0bzwvZGQ+PC9kaXY+PC9kbD4KICAgIDwvaGVhZGVyPgoKICAgIHt7LS0gMDEgVm9pY2UgLS19fQogICAgPHNlY3Rpb24gY2xhc3M9ImNvbnRhaW5lciBqb3VybmV5LXNlY3Rpb24iIGlkPSJ2b2ljZSI+CiAgICAgICAgPGRpdiBjbGFzcz0iam91cm5leS1zZWN0aW9uLWhlYWRpbmciPjxwIGNsYXNzPSJqb3VybmV5LWV5ZWJyb3ciPjAxIC8gVm9pY2U8L3A+PGgyPkJ1aWx0IGFyb3VuZCByZWFsIHF1ZXN0aW9ucy48YnI+PGVtPldyaXR0ZW4gbGlrZSBhIHBlcnNvbi48L2VtPjwvaDI+PHA+RGVubGllIGlzIG1hZGUgYnkgYSBkZXZlbG9wZXIgd2hvIGFsc28gdGVhY2hlcyBkYW5jZS4gQ29weSBzaG91bGQgc291bmQgbGlrZSB0aGUgY29udmVyc2F0aW9uIGluIHRoZSBzdHVkaW8gaGFsbHdheSwgYmFja2VkIGJ5IGRhdGVzIGFuZCBkZXRhaWxzLjwvcD48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJndWlkZS12b2ljZSI+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9InBsYWNlbWVudCI+CiAgICAgICAgICAgICAgICA8cCBjbGFzcz0iam91cm5leS1sYW5lLWxhYmVsIj5EbzwvcD4KICAgICAgICAgICAgICAgIDx1bD4KICAgICAgICAgICAgICAgICAgICA8bGk+U3RhcnQgZnJvbSB0aGUgZmFtaWx54oCZcyBxdWVzdGlvbjog4oCcV2hpY2ggY2xhc3Mgc2hvdWxkIG15IGNoaWxkIHRha2U/4oCdPC9saT4KICAgICAgICAgICAgICAgICAgICA8bGk+VXNlIGZpcnN0IHBlcnNvbiBmb3IgRGVubmlz4oCZcyBzdG9yeSwg4oCceW91ciBzdHVkaW/igJ0gZm9yIHRoZSBvd25lci48L2xpPgogICAgICAgICAgICAgICAgICAgIDxsaT5DaXRlIHJlYWwgZGF0ZXMsIHN0dWRpb3MsIGFuZCBvdXRjb21lcy4gU3BlY2lmaWMgYmVhdHMgaW1wcmVzc2l2ZS48L2xpPgogICAgICAgICAgICAgICAgICAgIDxsaT5LZWVwIGhlYWRsaW5lcyBzaG9ydDsgZmluaXNoIHdpdGggYSBwZXJpb2QuIDxlbT5JdGFsaWNpemU8L2VtPiB0aGUgdHVybi48L2xpPgogICAgICAgICAgICAgICAgICAgIDxsaT5Vc2Ugc2VudGVuY2UgY2FzZS4gTmFtZSBwcm9kdWN0cyBwbGFpbmx5OiBEZW5saWUsIERlbmxpZSBDbGFzcyBGaW5kZXIsIE15IENsYXNzIFBsYW4uPC9saT4KICAgICAgICAgICAgICAgIDwvdWw+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJzY2hlZHVsaW5nIj4KICAgICAgICAgICAgICAgIDxwIGNsYXNzPSJqb3VybmV5LWxhbmUtbGFiZWwiPkF2b2lkPC9wPgogICAgICAgICAgICAgICAgPHVsPgogICAgICAgICAgICAgICAgICAgIDxsaT5IeXBlIHdvcmRzOiByZXZvbHV0aW9uYXJ5LCBzZWFtbGVzcywgZ2FtZS1jaGFuZ2luZywgY3V0dGluZy1lZGdlLjwvbGk+CiAgICAgICAgICAgICAgICAgICAgPGxpPkluZmxhdGVkIGNsYWltcy4gSW50ZXJlc3QgaW4gYSBjbGFzcyBwbGFuIGlzIG5vdCBhIGNvbmZpcm1lZCByZWdpc3RyYXRpb24uPC9saT4KICAgICAgICAgICAgICAgICAgICA8bGk+Q291bnRkb3duIG9yIHNjYXJjaXR5IGxhbmd1YWdlIG9uIHRoZSBwbGF0Zm9ybSBwYWdlcy48L2xpPgogICAgICAgICAgICAgICAgICAgIDxsaT5FeGNsYW1hdGlvbiBtYXJrcyBpbiBoZWFkaW5ncy48L2xpPgogICAgICAgICAgICAgICAgICAgIDxsaT7igJxDbGFzcyBNYXRjaOKAnSBpbiBwdWJsaWMgY29weS4gSXQgd2FzIHRoZSB3b3JraW5nIG5hbWUuPC9saT4KICAgICAgICAgICAgICAgIDwvdWw+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgPC9zZWN0aW9uPgoKICAgIHt7LS0gMDIgTG9nbyAtLX19CiAgICA8c2VjdGlvbiBjbGFzcz0iY29udGFpbmVyIGpvdXJuZXktc2VjdGlvbiBwdC0wIiBpZD0ibG9nbyI+CiAgICAgICAgPGRpdiBjbGFzcz0iam91cm5leS1zZWN0aW9uLWhlYWRpbmciPjxwIGNsYXNzPSJqb3VybmV5LWV5ZWJyb3ciPjAyIC8gTG9nbzwvcD48aDI+TG9nby48L2gyPjxwPlRoZSB3b3JkbWFyayBsZWFkcyBpbiB0aGUgbmF2aWdhdGlvbiBhdCAxNzAgw5cgNjQgKDEzNCDDlyA1MCBvbiBwaG9uZXMpLiBHaXZlIGl0IGNsZWFyIHNwYWNlIGVxdWFsIHRvIHRoZSBoZWlnaHQgb2YgdGhlIOKAnETigJ0uPC9wPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9Imd1aWRlLWxvZ29zIj4KICAgICAgICAgICAgPGRpdj48aW1nIHNyYz0iL2ltYWdlcy9kZW5saWUtbG9nby1zdXBlci1jcm9wcGVkLnBuZyIgYWx0PSJEZW5saWUgd29yZG1hcmsiPjxzbWFsbD5Xb3JkbWFyayDCtyBkZW5saWUtbG9nby1zdXBlci1jcm9wcGVkLnBuZyDCtyBuYXYgYW5kIGRvY3VtZW50czwvc21hbGw+PC9kaXY+CiAgICAgICAgICAgIDxkaXY+PGltZyBzcmM9Ii9pbWFnZXMvZGVubGllLWljb24tdHJhbnNwYXJlbnQucG5nIiBhbHQ9IkRlbmxpZSBpY29uIj48c21hbGw+SWNvbiDCtyBkZW5saWUtaWNvbi10cmFuc3BhcmVudC5wbmcgwrcgZmF2aWNvbnMsIGF2YXRhcnM8L3NtYWxsPjwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJkYXJrIj48aW1nIHNyYz0iL2ltYWdlcy9kZW5saWUtaWNvbi10cmFuc3BhcmVudC5wbmciIGFsdD0iRGVubGllIGljb24gb24gbmF2eSI+PHNtYWxsPkNoZWNrIHRoZSBpY29uIG9uIG5hdnkgYmVmb3JlIHVzaW5nIGl0IG9uIGRhcmsgYmFuZHMuPC9zbWFsbD48L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgIDwvc2VjdGlvbj4KCiAgICB7ey0tIDAzIENvbG9yIC0tfX0KICAgIDxzZWN0aW9uIGNsYXNzPSJqb3VybmV5LWNvbnZlcmdlbmNlIiBpZD0iY29sb3IiPgogICAgICAgIDxkaXYgY2xhc3M9ImNvbnRhaW5lciBqb3VybmV5LXNlY3Rpb24iPgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJqb3VybmV5LXNlY3Rpb24taGVhZGluZyI+PHAgY2xhc3M9ImpvdXJuZXktZXllYnJvdyI+MDMgLyBDb2xvcjwvcD48aDI+TW9zdGx5IHBhcGVyIGFuZCBpbmsuPGJyPjxlbT5Db2xvciBjYXJyaWVzIG1lYW5pbmcuPC9lbT48L2gyPjxwPk5hdnkgYW5kIHBhcGVyIGRvIHRoZSB3b3JrLiBHb2xkIG1hcmtzIHRoZSBhY3Rpb24uIFJvc2UgYW5kIGJsdWUgYXJlIHJlc2VydmVkIGZvciB0aGUgdHdvIHBhdGhzIGluIHRoZSBzdG9yeSwgc28gYSByZWFkZXIgY2FuIGZvbGxvdyB0aGVtIGJ5IGNvbG9yIGFsb25lLjwvcD48L2Rpdj4KCiAgICAgICAgICAgIDxzcGFuIGNsYXNzPSJndWlkZS1sYWJlbCI+Q29yZSBwYWxldHRlPC9zcGFuPgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJndWlkZS1zd2F0Y2hlcyI+CiAgICAgICAgICAgICAgICBAZm9yZWFjaCgkY29yZSBhcyBbJG5hbWUsICRoZXgsICR1c2UsICRjbGFzc10pCiAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzcz0iZ3VpZGUtc3dhdGNoIj48ZGl2IGNsYXNzPSJndWlkZS1zd2F0Y2gtY2hpcCIgc3R5bGU9ImJhY2tncm91bmQ6IHt7ICRoZXggfX0iPjwvZGl2PjxkaXY+PHN0cm9uZz57eyAkbmFtZSB9fTwvc3Ryb25nPjxjb2RlPnt7ICRoZXggfX1AaWYoJGNsYXNzKSDCtyAue3sgJGNsYXNzIH19IC8gLnt7ICRjbGFzcyB9fS1iZyBAZW5kaWY8L2NvZGU+PHA+e3sgJHVzZSB9fTwvcD48L2Rpdj48L2Rpdj4KICAgICAgICAgICAgICAgIEBlbmRmb3JlYWNoCiAgICAgICAgICAgIDwvZGl2PgoKICAgICAgICAgICAgPHNwYW4gY2xhc3M9Imd1aWRlLWxhYmVsIj5TdG9yeSBwYWxldHRlPC9zcGFuPgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJndWlkZS1zd2F0Y2hlcyI+CiAgICAgICAgICAgICAgICBAZm9yZWFjaCgkc3RvcnkgYXMgWyRuYW1lLCAkaGV4LCAkdXNlLCAkdGludF0pCiAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzcz0iZ3VpZGUtc3dhdGNoIj48ZGl2IGNsYXNzPSJndWlkZS1zd2F0Y2gtY2hpcCIgc3R5bGU9ImJhY2tncm91bmQ6IHt7ICR0aW50ID8gImxpbmVhci1ncmFkaWVudCg5MGRlZywgJGhleCA2MiUsICR0aW50IDYyJSkiIDogJGhleCB9fSI+PC9kaXY+PGRpdj48c3Ryb25nPnt7ICRuYW1lIH19PC9zdHJvbmc+PGNvZGU+e3sgJGhleCB9fUBpZigkdGludCkgwrcgdGludCB7eyAkdGludCB9fUBlbmRpZjwvY29kZT48cD57eyAkdXNlIH19PC9wPjwvZGl2PjwvZGl2PgogICAgICAgICAgICAgICAgQGVuZGZvcmVhY2gKICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICA8c3BhbiBjbGFzcz0iZ3VpZGUtbGFiZWwiPlByb3BvcnRpb24gb24gYSB0eXBpY2FsIHBhZ2U8L3NwYW4+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9Imd1aWRlLXJhdGlvIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkFib3V0IDc1JSBwYXBlciwgMTUlIG5hdnksIDYlIHNhbmQgYW5kIHRpbnRzLCA0JSBnb2xkIj4KICAgICAgICAgICAgICAgIDxzcGFuIHN0eWxlPSJmbGV4OiA3NTsgYmFja2dyb3VuZDogI2ZhZjhmNCI+PC9zcGFuPjxzcGFuIHN0eWxlPSJmbGV4OiAxNTsgYmFja2dyb3VuZDogIzFmMmE0NCI+PC9zcGFuPjxzcGFuIHN0eWxlPSJmbGV4OiA2OyBiYWNrZ3JvdW5kOiAjZTlkZGM4Ij48L3NwYW4+PHNwYW4gc3R5bGU9ImZsZXg6IDQ7IGJhY2tncm91bmQ6ICNjOWE5NmUiPjwvc3Bhbj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxwIGNsYXNzPSJndWlkZS1ub3RlIG10LTMiPlVzZSBSb3NlIDxjb2RlPiNCNDY2NzI8L2NvZGU+IGZvciBsaW5lcyBhbmQgZG90cy4gRm9yIHNtYWxsIHRleHQgaW4gdGhlIHJvc2UgZmFtaWx5LCB1c2UgRW1waGFzaXMgUm9zZSA8Y29kZT4jOTM2MDZBPC9jb2RlPiwgd2hpY2ggcmVhZHMgYmV0dGVyIG9uIHBhcGVyLiBHb2xkIGlzIGEgZmlsbCwgbm90IGEgdGV4dCBjb2xvciBvbiBsaWdodCBiYWNrZ3JvdW5kcy48L3A+CiAgICAgICAgPC9kaXY+CiAgICA8L3NlY3Rpb24+CgogICAge3stLSAwNCBUeXBlIC0tfX0KICAgIDxzZWN0aW9uIGNsYXNzPSJjb250YWluZXIgam91cm5leS1zZWN0aW9uIiBpZD0idHlwZSI+CiAgICAgICAgPGRpdiBjbGFzcz0iam91cm5leS1zZWN0aW9uLWhlYWRpbmciPjxwIGNsYXNzPSJqb3VybmV5LWV5ZWJyb3ciPjA0IC8gVHlwb2dyYXBoeTwvcD48aDI+UGxheWZhaXIgdG8gc3BlYWsuPGJyPjxlbT5MYXRvIHRvIGV4cGxhaW4uPC9lbT48L2gyPjxwPkhlYWRpbmdzIGFyZSBQbGF5ZmFpciBEaXNwbGF5IEJsYWNrIHdpdGggdGlnaHQgdHJhY2tpbmcuIFRoZSBpdGFsaWMgYWNjZW50IHN3aXRjaGVzIHRvIHRoZSByZWd1bGFyIHdlaWdodCBpbiBFbXBoYXNpcyBSb3NlLiBFdmVyeXRoaW5nIGVsc2UgaXMgTGF0byBhdCBhIGdlbmVyb3VzIDEuNyBsaW5lIGhlaWdodC48L3A+PC9kaXY+CgogICAgICAgIDxkaXYgY2xhc3M9Imd1aWRlLXR5cGUtcm93Ij48c21hbGw+SDEgwrcgUGxheWZhaXIgOTAwPGJyPmNsYW1wKDMuNXJlbSwgNy40dncsIDdyZW0pPGJyPnRyYWNraW5nIOKIkjAuMDM1ZW08L3NtYWxsPjxoMSBjbGFzcz0ibS0wIj5GaW5kIHRoZSA8ZW0+Zml0LjwvZW0+PC9oMT48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJndWlkZS10eXBlLXJvdyI+PHNtYWxsPkgyIMK3IFBsYXlmYWlyIDkwMDxicj5jbGFtcCgyLjRyZW0sIDQuMnZ3LCA0LjFyZW0pPC9zbWFsbD48aDI+RGlmZmVyZW50IHN0dWRpb3MuPGJyPlRoZSBzYW1lIG5lZWQgZm9yIGNsYXJpdHkuPC9oMj48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJndWlkZS10eXBlLXJvdyI+PHNtYWxsPkgzIMK3IFBsYXlmYWlyIDkwMDxicj5jbGFtcCgxLjg1cmVtLCAyLjZ2dywgMi42cmVtKTwvc21hbGw+PGgzPkJldHRlciB3aXRoIGV2ZXJ5IHNlYXNvbi48L2gzPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9Imd1aWRlLXR5cGUtcm93Ij48c21hbGw+UHVsbCBxdW90ZSDCtyBQbGF5ZmFpciA0MDA8YnI+Y2xhbXAoMS40cmVtLCAyLjN2dywgMi4xcmVtKSwgMS41PC9zbWFsbD48ZGl2IGNsYXNzPSJqb3VybmV5LWludHJvIiBzdHlsZT0iZGlzcGxheTpibG9jayI+PHA+4oCcV2hhdCBsZXZlbCBpcyBteSBjaGlsZD/igJ08L3A+PC9kaXY+PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iZ3VpZGUtdHlwZS1yb3ciPjxzbWFsbD5FeWVicm93IMK3IExhdG8gNzAwPGJyPjAuNzVyZW0sIGNhcHMsIDAuMTJlbTwvc21hbGw+PHAgY2xhc3M9ImpvdXJuZXktZXllYnJvdyI+MDIgLyBUaGUgaWRlYXMgY29tZSB0b2dldGhlcjwvcD48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJndWlkZS10eXBlLXJvdyI+PHNtYWxsPkRhdGUgwrcgTGF0byA3MDA8YnI+MC43NXJlbSwgY2FwcywgMC4wNjVlbTwvc21hbGw+PHAgY2xhc3M9ImpvdXJuZXktZGF0ZSI+TWF54oCTSnVuZSAyMDI0IMK3IE1vcmUgdGhhbiBhIHJlc3VsdDwvcD48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJndWlkZS10eXBlLXJvdyI+PHNtYWxsPkxlYWQgwrcgTGF0byA0MDA8YnI+MS4wOOKAkzEuMXJlbSwgMS43PC9zbWFsbD48cCBzdHlsZT0iZm9udC1zaXplOjEuMXJlbSI+SSBidWlsdCB0b29scyB0byBhbnN3ZXIgZWFjaCBxdWVzdGlvbiBmb3IgcmVhbCBkYW5jZSBzdHVkaW9zLiBPdmVyIHllYXJzIG9mIGZlZWRiYWNrLCB0aG9zZSBwcm9qZWN0cyBncmV3IHRvZ2V0aGVyLjwvcD48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJndWlkZS10eXBlLXJvdyI+PHNtYWxsPkJvZHkgwrcgTGF0byA0MDA8YnI+MXJlbSwgMS43PC9zbWFsbD48cD5GYW1pbGllcyBjb3VsZCBuYXJyb3cgdGhlIG9wdGlvbnMsIGNob29zZSBmYXZvcml0ZXMsIGFuZCBrZWVwIGEgdXNlZnVsIHNob3J0bGlzdC4gU3RhZmYgY291bGQgc3VwcGx5IHRoZSBzY2hlZHVsZSB0aHJvdWdoIGEgc3ByZWFkc2hlZXQuPC9wPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9Imd1aWRlLXR5cGUtcm93Ij48c21hbGw+U21hbGwgwrcgTGF0byA0MDA8YnI+MC43OHJlbSwgTXV0ZWQ8L3NtYWxsPjxwIGNsYXNzPSJqb3VybmV5LXNtYWxsIj5DdXJyZW50IHByb2R1Y3Qgc2NyZWVuc2hvdHMsIE9jdG9iZXIgMjAyNi48L3A+PC9kaXY+CiAgICAgICAgPHAgY2xhc3M9Imd1aWRlLW5vdGUgbXQtNCI+T2xkZXIgbWFya2V0aW5nIHBhZ2VzIHVzZSB0aGUgZml4ZWQgc2NhbGUgaW4gc3R5bGUtbXQuY3NzICg8Y29kZT4uZm9udC1zbTwvY29kZT4gMTcuNXB4LCA8Y29kZT4uZm9udC1tZDwvY29kZT4gMjIuMjVweCwgPGNvZGU+LmZvbnQtbGc8L2NvZGU+IDQ0LjVweCwgPGNvZGU+LmZvbnQteGw8L2NvZGU+IDYzcHgpLiBOZXcgcGFnZXMgc2hvdWxkIHVzZSB0aGUgZmx1aWQgc3Rvcnkgc2l6ZXMgYWJvdmUuPC9wPgogICAgPC9zZWN0aW9uPgoKICAgIHt7LS0gMDUgQWN0aW9ucyAtLX19CiAgICA8c2VjdGlvbiBjbGFzcz0iY29udGFpbmVyIGpvdXJuZXktc2VjdGlvbiBwdC0wIiBpZD0iYWN0aW9ucyI+CiAgICAgICAgPGRpdiBjbGFzcz0iam91cm5leS1zZWN0aW9uLWhlYWRpbmciPjxwIGNsYXNzPSJqb3VybmV5LWV5ZWJyb3ciPjA1IC8gQWN0aW9uczwvcD48aDI+QnV0dG9ucyBhbmQgbGlua3MuPC9oMj48cD5PbmUgZ29sZCBidXR0b24gcGVyIHZpZXcgbGVhZHMuIFNxdWFyZSBjb3JuZXJzLCBubyBzaGFkb3cuIFRleHQgbGlua3MgYXJlIGJvbGQgd2l0aCBhIDFweCBydWxlLCBhbmQgZW5kIHdpdGggYW4gYXJyb3cgdGhhdCBzYXlzIHdoZXJlIHRoZXkgZ28uPC9wPjwvZGl2PgogICAgICAgIDxzcGFuIGNsYXNzPSJndWlkZS1sYWJlbCI+T24gcGFwZXI8L3NwYW4+CiAgICAgICAgPGRpdiBjbGFzcz0iZ3VpZGUtcm93Ij4KICAgICAgICAgICAgPGEgaHJlZj0ie3sgcm91dGUoJ2RlbmxpZS5wbGF0Zm9ybScpIH19IiBjbGFzcz0iZGVubGllLWJ1dHRvbiBzb2Z0LWdvbGQtYmcgZGVlcC1jaGFyY29hbCI+RXhwbG9yZSBEZW5saWUg4oaSPC9hPgogICAgICAgICAgICA8YSBocmVmPSIjYWN0aW9ucyIgY2xhc3M9ImRlbmxpZS1idXR0b24gZGVlcC1uYXZ5LWJnIHNvZnQtd2hpdGUiPkJvb2sgYSBjYWxsIHdpdGggdXM8L2E+CiAgICAgICAgICAgIDxhIGhyZWY9IiNhY3Rpb25zIiBjbGFzcz0iam91cm5leS10ZXh0LWxpbmsiPkZvbGxvdyB0aGUgc3RvcnkgPHNwYW4gYXJpYS1oaWRkZW49InRydWUiPuKGkzwvc3Bhbj48L2E+CiAgICAgICAgICAgIDxhIGhyZWY9IiNhY3Rpb25zIiBjbGFzcz0iam91cm5leS10ZXh0LWxpbmsiPlZpc2l0IE1EVSBMZXZlbHMg4oaXPC9hPgogICAgICAgIDwvZGl2PgogICAgICAgIDxwIGNsYXNzPSJndWlkZS1ub3RlIG10LTMiPjxjb2RlPuKGkzwvY29kZT4ganVtcHMgd2l0aGluIHRoZSBwYWdlIMK3IDxjb2RlPuKGkjwvY29kZT4gZ29lcyB0byBhbm90aGVyIERlbmxpZSBwYWdlIMK3IDxjb2RlPuKGlzwvY29kZT4gbGVhdmVzIHRoZSBzaXRlIG9yIG9wZW5zIGEgbmV3IHRhYi48L3A+CiAgICAgICAgPHNwYW4gY2xhc3M9Imd1aWRlLWxhYmVsIj5PbiBuYXZ5PC9zcGFuPgogICAgICAgIDxkaXYgY2xhc3M9Imd1aWRlLXBhbmVsIG5hdnkiPgogICAgICAgICAgICA8cCBjbGFzcz0iam91cm5leS1leWVicm93Ij5UaGUgdGhyZWFkIHRocm91Z2ggaXQgYWxsPC9wPgogICAgICAgICAgICBAaW5jbHVkZSgnX2RlbmxpZS1jb250YWN0JykKICAgICAgICA8L2Rpdj4KICAgICAgICA8c3BhbiBjbGFzcz0iZ3VpZGUtbGFiZWwiPk5hdmlnYXRpb248L3NwYW4+CiAgICAgICAgPGRpdiBjbGFzcz0iZGVubGllLWdsb2JhbC1saW5rcyBqdXN0aWZ5LWNvbnRlbnQtc3RhcnQiIHN0eWxlPSJiYWNrZ3JvdW5kOiNmZmY7Ym9yZGVyOjFweCBzb2xpZCAjZTFkOWQ2O3BhZGRpbmc6MTBweCAyNHB4Ij4KICAgICAgICAgICAgPGEgaHJlZj0iI2FjdGlvbnMiPkhvdyBEZW5saWUgd29ya3M8L2E+PGEgaHJlZj0iI2FjdGlvbnMiIGFyaWEtY3VycmVudD0icGFnZSI+T3VyIHN0b3J5PC9hPjxhIGhyZWY9IiNhY3Rpb25zIiBjbGFzcz0iZGVubGllLWNvbnRhY3QtbGluayI+Qm9vayBhIGNhbGw8L2E+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPHAgY2xhc3M9Imd1aWRlLW5vdGUgbXQtMyI+Q3VycmVudCBwYWdlIGdldHMgYSAycHggPGNvZGU+IzlDNzU0MDwvY29kZT4gdW5kZXJsaW5lLiBGb2N1cyByaW5ncyBhcmUgM3B4IEVtcGhhc2lzIFJvc2Ugd2l0aCBhIDZweCBvZmZzZXQuPC9wPgogICAgPC9zZWN0aW9uPgoKICAgIHt7LS0gMDYgU3RvcnkgY29tcG9uZW50cyAtLX19CiAgICA8c2VjdGlvbiBjbGFzcz0iam91cm5leS1jb252ZXJnZW5jZSIgaWQ9InN0b3J5Ij4KICAgICAgICA8ZGl2IGNsYXNzPSJjb250YWluZXIgam91cm5leS1zZWN0aW9uIj4KICAgICAgICAgICAgPGRpdiBjbGFzcz0iam91cm5leS1zZWN0aW9uLWhlYWRpbmciPjxwIGNsYXNzPSJqb3VybmV5LWV5ZWJyb3ciPjA2IC8gU3RvcnkgY29tcG9uZW50czwvcD48aDI+VGhlIHNpZ25hdHVyZSBwaWVjZXMuPC9oMj48cD5UaGVzZSBjYW1lIGZyb20gT3VyIHN0b3J5IGFuZCBhcmUgdGhlIG1vc3QgcmVjb2duaXphYmxlIHBhcnRzIG9mIHRoZSBicmFuZC4gQWRkIDxjb2RlIGNsYXNzPSJndWlkZS1jb2RlIj4ucGxhY2VtZW50PC9jb2RlPiBvciA8Y29kZSBjbGFzcz0iZ3VpZGUtY29kZSI+LnNjaGVkdWxpbmc8L2NvZGU+IHRvIGFueSBvZiB0aGVtIHRvIHNldCB0aGUgbGFuZSBjb2xvci48L3A+PC9kaXY+CgogICAgICAgICAgICA8c3BhbiBjbGFzcz0iZ3VpZGUtbGFiZWwiPlBhdGggbWFwIMK3IC5qb3VybmV5LW1hcDwvc3Bhbj4KICAgICAgICAgICAgPGRpdiBjbGFzcz0iam91cm5leS1tYXAgcHgtMCBwYi0wIj4KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3M9ImpvdXJuZXktbWFwLWxhbmVzIj4KICAgICAgICAgICAgICAgICAgICA8YSBocmVmPSIjc3RvcnkiIGNsYXNzPSJqb3VybmV5LW1hcC1sYW5lIHBsYWNlbWVudCI+PHNwYW4+VEhFIFBMQUNFTUVOVCBQQVRIPC9zcGFuPjxzdHJvbmc+TGV2ZWwgUGxhY2VtZW50PC9zdHJvbmc+PHNwYW4gY2xhc3M9ImpvdXJuZXktbWFwLWFycm93IiBhcmlhLWhpZGRlbj0idHJ1ZSI+4oaTPC9zcGFuPjxzdHJvbmc+QXNjZW5zaW9uPC9zdHJvbmc+PHNtYWxsPlByaXZhdGUgcmVzdWx0cyDihpIgcGVyc29uYWwgZ3VpZGFuY2U8L3NtYWxsPjwvYT4KICAgICAgICAgICAgICAgICAgICA8YSBocmVmPSIjc3RvcnkiIGNsYXNzPSJqb3VybmV5LW1hcC1sYW5lIHNjaGVkdWxpbmciPjxzcGFuPlRIRSBTQ0hFRFVMSU5HIFBBVEg8L3NwYW4+PHN0cm9uZz5GYW1pbHkgRmxleDwvc3Ryb25nPjxzcGFuIGNsYXNzPSJqb3VybmV5LW1hcC1hcnJvdyIgYXJpYS1oaWRkZW49InRydWUiPuKGkzwvc3Bhbj48c3Ryb25nPlJlZmluZW1lbnRzPC9zdHJvbmc+PHNtYWxsPkZhbWlseSBwcmVmZXJlbmNlcyDihpIgYSB1c2VmdWwgc2hvcnRsaXN0PC9zbWFsbD48L2E+CiAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3M9ImpvdXJuZXktam9pbiIgYXJpYS1oaWRkZW49InRydWUiPjwvZGl2PgogICAgICAgICAgICAgICAgPGEgaHJlZj0iI3N0b3J5IiBjbGFzcz0iam91cm5leS1tYXAtbWVyZ2UiPjxzbWFsbD5USEUgSURFQVMgTUVFVDwvc21hbGw+PHN0cm9uZz5NRFUgTGV2ZWxzPC9zdHJvbmc+PHNwYW4+UGxhY2VtZW50ICsgdGhlIGFjdHVhbCBjbGFzcyBzY2hlZHVsZTwvc3Bhbj48L2E+CiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzPSJqb3VybmV5LXN0ZW0iIGFyaWEtaGlkZGVuPSJ0cnVlIj48L2Rpdj4KICAgICAgICAgICAgICAgIDxhIGhyZWY9IiNzdG9yeSIgY2xhc3M9ImpvdXJuZXktbWFwLWZpbmFsIj48c3Ryb25nPkRlbmxpZTwvc3Ryb25nPjxzcGFuPkEgcGVyc29uYWxpemVkIHN0dWRpbyB3ZWJzaXRlLCBidWlsdCBhcm91bmQgdGhlIGZhbWlseTwvc3Bhbj48c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+4oaXPC9zcGFuPjwvYT4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICA8L3NlY3Rpb24+CgogICAgPHNlY3Rpb24gY2xhc3M9ImNvbnRhaW5lciBqb3VybmV5LXNlY3Rpb24iPgogICAgICAgIDxzcGFuIGNsYXNzPSJndWlkZS1sYWJlbCBtdC0wIj5UaW1lbGluZSBsYW5lcyDCtyAuam91cm5leS1sYW5lICsgLmpvdXJuZXktZW50cnk8L3NwYW4+CiAgICAgICAgPGRpdiBjbGFzcz0iam91cm5leS1sYW5lcyI+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9ImpvdXJuZXktbGFuZSBwbGFjZW1lbnQiPgogICAgICAgICAgICAgICAgPHAgY2xhc3M9ImpvdXJuZXktbGFuZS1sYWJlbCI+U3R1ZGlvIG5hbWUgwrcgQ2l0eSwgU1Q8L3A+CiAgICAgICAgICAgICAgICA8c2VjdGlvbiBjbGFzcz0iam91cm5leS1lbnRyeSI+CiAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3M9ImpvdXJuZXktZGF0ZSI+TWF5IDIwMjAgwrcgVGhlIGZvdW5kYXRpb248L3A+CiAgICAgICAgICAgICAgICAgICAgPGgzPkxldmVsIFBsYWNlbWVudDwvaDM+CiAgICAgICAgICAgICAgICAgICAgPHA+RWFjaCBlbnRyeSBoYXMgYSBkYXRlIGxpbmUsIGEgaGVhZGluZywgYW5kIGEgc2hvcnQgcGFyYWdyYXBoLiBBIGRvdCBtYXJrcyBpdCBvbiB0aGUgbGFuZS48L3A+CiAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzcz0iam91cm5leS13b3JrZmxvdyIgYXJpYS1sYWJlbD0iRXhhbXBsZSB3b3JrZmxvdyI+PHNwYW4+UmVnaXN0ZXIgd2l0aCBzdHVkaW8gZW1haWw8L3NwYW4+PHNwYW4gYXJpYS1oaWRkZW49InRydWUiPuKGkzwvc3Bhbj48c3Bhbj5NYXRjaCB0aGUgZmFtaWx54oCZcyByZWNvcmRzPC9zcGFuPjxzcGFuIGFyaWEtaGlkZGVuPSJ0cnVlIj7ihpM8L3NwYW4+PHNwYW4+VmlldyBwcml2YXRlIHBsYWNlbWVudHM8L3NwYW4+PC9kaXY+CiAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3M9ImpvdXJuZXktc21hbGwiPldvcmtmbG93IMK3IC5qb3VybmV5LXdvcmtmbG93PC9wPgogICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzPSJqb3VybmV5LXRha2Vhd2F5Ij48c3Ryb25nPlRoZSBpZGVhIHRoYXQgY2FycmllZCBmb3J3YXJkPC9zdHJvbmc+VGFrZWF3YXkgwrcgLmpvdXJuZXktdGFrZWF3YXkuIE9uZSBzZW50ZW5jZSB0aGUgcmVhZGVyIHNob3VsZCByZW1lbWJlci48L3A+CiAgICAgICAgICAgICAgICA8L3NlY3Rpb24+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJqb3VybmV5LWxhbmUgc2NoZWR1bGluZyI+CiAgICAgICAgICAgICAgICA8cCBjbGFzcz0iam91cm5leS1sYW5lLWxhYmVsIj5TdHVkaW8gbmFtZSDCtyBDaXR5LCBTVDwvcD4KICAgICAgICAgICAgICAgIDxzZWN0aW9uIGNsYXNzPSJqb3VybmV5LWVudHJ5Ij4KICAgICAgICAgICAgICAgICAgICA8cCBjbGFzcz0iam91cm5leS1kYXRlIj4yMDI04oCTMjAyNiDCtyBMZWFybmluZyBhZnRlciBsYXVuY2g8L3A+CiAgICAgICAgICAgICAgICAgICAgPGgzPkJldHRlciB3aXRoIGV2ZXJ5IHNlYXNvbi48L2gzPgogICAgICAgICAgICAgICAgICAgIDxvbCBjbGFzcz0iam91cm5leS1taWxlc3RvbmVzIj4KICAgICAgICAgICAgICAgICAgICAgICAgPGxpPjx0aW1lPk1hcmNoIDIwMjU8L3RpbWU+PHNwYW4+TWlsZXN0b25lcyDCtyAuam91cm5leS1taWxlc3RvbmVzLiBEYXRlZCwgcGFzdCB0ZW5zZSwgb25lIGNoYW5nZSBlYWNoLjwvc3Bhbj48L2xpPgogICAgICAgICAgICAgICAgICAgICAgICA8bGk+PHRpbWU+SnVuZSAyMDI1PC90aW1lPjxzcGFuPlRoZSBkYXRlIHBpY2tzIHVwIHRoZSBsYW5lIGNvbG9yLjwvc3Bhbj48L2xpPgogICAgICAgICAgICAgICAgICAgIDwvb2w+CiAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3M9ImpvdXJuZXktdGFrZWF3YXkiPjxzdHJvbmc+VGhlIGlkZWEgdGhhdCBjYXJyaWVkIGZvcndhcmQ8L3N0cm9uZz5UYWtlYXdheXMgdXNlIHRoZSBsYW5l4oCZcyB0aW50LjwvcD4KICAgICAgICAgICAgICAgIDwvc2VjdGlvbj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CgogICAgICAgIDxzcGFuIGNsYXNzPSJndWlkZS1sYWJlbCI+UHJpbmNpcGxlcyDCtyAuam91cm5leS1wcmluY2lwbGVzPC9zcGFuPgogICAgICAgIDxkaXYgY2xhc3M9ImpvdXJuZXktcHJpbmNpcGxlcyBtdC0wIj4KICAgICAgICAgICAgPGRpdj48c3Bhbj4wMTwvc3Bhbj48aDM+UGVyc29uYWwgdG8gdGhlIGZhbWlseS48L2gzPjxwPk51bWJlcmVkIGluIGdvbGQsIHRocmVlIGFjcm9zcywgYSBzaG9ydCBoZWFkaW5nIGVuZGluZyBpbiBhIHBlcmlvZC48L3A+PC9kaXY+CiAgICAgICAgICAgIDxkaXY+PHNwYW4+MDI8L3NwYW4+PGgzPlByYWN0aWNhbCBmb3IgdGhlaXIgd2Vlay48L2gzPjxwPk9uZSBvciB0d28gc2VudGVuY2VzIG9mIHN1cHBvcnQuPC9wPjwvZGl2PgogICAgICAgICAgICA8ZGl2PjxzcGFuPjAzPC9zcGFuPjxoMz5NYW5hZ2VhYmxlIGZvciB0aGUgc3R1ZGlvLjwvaDM+PHA+U3RhY2tzIHRvIG9uZSBjb2x1bW4gb24gcGhvbmVzLjwvcD48L2Rpdj4KICAgICAgICA8L2Rpdj4KCiAgICAgICAgPHNwYW4gY2xhc3M9Imd1aWRlLWxhYmVsIj5EaXNjbG9zdXJlIMK3IC5qb3VybmV5LWRldGFpbHM8L3NwYW4+CiAgICAgICAgPGRldGFpbHMgY2xhc3M9ImpvdXJuZXktZGV0YWlscyI+PHN1bW1hcnk+U2VlIHRoZSBzdHVkaW8gc2lkZSBvZiBEZW5saWUgPHNwYW4gYXJpYS1oaWRkZW49InRydWUiPis8L3NwYW4+PC9zdW1tYXJ5PjxwIGNsYXNzPSJwYi0zIj5TZWNvbmRhcnkgZGV0YWlsIHN0YXlzIGZvbGRlZCBhd2F5LiBUaGUgcGx1cyB0dXJucyBpbnRvIGEgY2xvc2UgbWFyayB3aGVuIG9wZW4uPC9wPjwvZGV0YWlscz4KICAgIDwvc2VjdGlvbj4KCiAgICB7ey0tIDA3IE1lZGlhIC0tfX0KICAgIDxzZWN0aW9uIGNsYXNzPSJjb250YWluZXIgam91cm5leS1zZWN0aW9uIHB0LTAiIGlkPSJtZWRpYSI+CiAgICAgICAgPGRpdiBjbGFzcz0iam91cm5leS1zZWN0aW9uLWhlYWRpbmciPjxwIGNsYXNzPSJqb3VybmV5LWV5ZWJyb3ciPjA3IC8gTWVkaWE8L3A+PGgyPlNob3cgdGhlIHJlYWwgcHJvZHVjdC48L2gyPjxwPlNjcmVlbnNob3RzIHNpdCBpbiBDU1MgZGV2aWNlIGZyYW1lcyBvbiBhIHdhcm0gc3RhZ2UsIHdpdGggYSBjYXB0aW9uIHRoYXQgc2F5cyB3aGF0IHRoZSByZWFkZXIgaXMgc2VlaW5nIGFuZCB3aGVuIGl0IHdhcyBjYXB0dXJlZC4gVXNlIDxjb2RlIGNsYXNzPSJndWlkZS1jb2RlIj4mbHQ7eC1wcm9qZWN0LW1lZGlhJmd0OzwvY29kZT4uPC9wPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImpvdXJuZXktcHJvZHVjdC1wYWlyIj4KICAgICAgICAgICAgPHgtcHJvamVjdC1tZWRpYSBkZXZpY2U9InBob25lIiBpbWFnZT0iL2ltYWdlcy9qb3VybmV5L21kdS1wbGFjZW1lbnQtbW9iaWxlLmpwZyIgYWx0PSJBIHBsYWNlbWVudCByZXN1bHQgb24gYSBwaG9uZSIgY2FwdGlvbj0iZGV2aWNlPSZxdW90O3Bob25lJnF1b3Q7IMK3IHBlcnNvbmFsIHJlc3VsdHMsIG1vYmlsZSBmbG93cy4iIC8+CiAgICAgICAgICAgIDx4LXByb2plY3QtbWVkaWEgZGV2aWNlPSJsYXB0b3AiIGltYWdlPSIvaW1hZ2VzL2RlbmxpZS8yNS1jbGFzcy1maW5kZXItZGVza3RvcC53ZWJwIiBhbHQ9IkRlbmxpZSBDbGFzcyBGaW5kZXIgYWxvbmdzaWRlIE15IENsYXNzIFBsYW4iIGNhcHRpb249ImRldmljZT0mcXVvdDtsYXB0b3AmcXVvdDsgwrcgaGVybyBhbmQgZmxhZ3NoaXAgc2NyZWVucy4iIC8+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPHgtcHJvamVjdC1tZWRpYSBpbWFnZT0iL2ltYWdlcy9kZW5saWUvMjctc2VsZWN0ZWQtY2xhc3MtcGxhbi53ZWJwIiBhbHQ9Ik1hdGNoaW5nIGNsYXNzZXMgd2l0aCBhIHNhdmVkIGNsYXNzIHBsYW4iIGxhYmVsPSJEZW5saWUiIGNhcHRpb249ImRldmljZT0mcXVvdDticm93c2VyJnF1b3Q7IChkZWZhdWx0KSDCtyBzdXBwb3J0aW5nIHNjcmVlbnMsIHdpdGggYSBsYWJlbCBpbiB0aGUgYmFyLiIgLz4KICAgIDwvc2VjdGlvbj4KCiAgICB7ey0tIDA4IExheW91dCAtLX19CiAgICA8c2VjdGlvbiBjbGFzcz0iY29udGFpbmVyIGpvdXJuZXktc2VjdGlvbiBwdC0wIiBpZD0ibGF5b3V0Ij4KICAgICAgICA8ZGl2IGNsYXNzPSJqb3VybmV5LXNlY3Rpb24taGVhZGluZyI+PHAgY2xhc3M9ImpvdXJuZXktZXllYnJvdyI+MDggLyBMYXlvdXQgYW5kIHNwYWNpbmc8L3A+PGgyPlJvb20gdG8gYnJlYXRoZS48L2gyPjxwPkJvb3RzdHJhcOKAmXMgY29udGFpbmVyIHNldHMgdGhlIHdpZHRoLiBTZWN0aW9ucyBhcmUgc2VwYXJhdGVkIGJ5IHNwYWNlIGFuZCBieSBmdWxsLXdpZHRoIGNvbG9yIGJhbmRzLCBub3QgYnkgYm94ZXMgb3Igcm91bmRlZCBjYXJkcy48L3A+PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iZ3VpZGUtc3BhY2luZyIgYXJpYS1oaWRkZW49InRydWUiPgogICAgICAgICAgICBAZm9yZWFjaChbNiA9PiAnU21hbGwgZ2FwJywgMjggPT4gJ1BhcmFncmFwaCBibG9jaycsIDQwID0+ICdHcmlkIGdhcCcsIDcwID0+ICdTcGxpdCBnYXAnLCA4NCA9PiAnU2VjdGlvbiddIGFzICRweCA9PiAkbGFiZWwpCiAgICAgICAgICAgICAgICA8ZGl2PjxzcGFuIHN0eWxlPSJ3aWR0aDoge3sgJHB4IH19cHg7IGhlaWdodDoge3sgJHB4IH19cHgiPjwvc3Bhbj57eyAkcHggfX1weDxicj57eyAkbGFiZWwgfX08L2Rpdj4KICAgICAgICAgICAgQGVuZGZvcmVhY2gKICAgICAgICA8L2Rpdj4KICAgICAgICA8b2wgY2xhc3M9ImpvdXJuZXktbWlsZXN0b25lcyBtdC01Ij4KICAgICAgICAgICAgPGxpPjx0aW1lPlNlY3Rpb25zPC90aW1lPjxzcGFuPjg0cHggdG9wIGFuZCBib3R0b20gb24gZGVza3RvcCwgNTVweCBvbiBwaG9uZXMuIEFsdGVybmF0ZSBwYXBlciwgc2FuZCwgYW5kIGEgZmluYWwgbmF2eSBiYW5kLjwvc3Bhbj48L2xpPgogICAgICAgICAgICA8bGk+PHRpbWU+U3BsaXRzPC90aW1lPjxzcGFuPlR3byBlcXVhbCBjb2x1bW5zIHdpdGggYSA3MHB4IGdhcDogaGVhZGluZyBvbiB0aGUgbGVmdCwgcHJvc2Ugb24gdGhlIHJpZ2h0LiBPbmUgY29sdW1uIGJlbG93IDc2OHB4Ljwvc3Bhbj48L2xpPgogICAgICAgICAgICA8bGk+PHRpbWU+Q29ybmVyczwvdGltZT48c3Bhbj5TcXVhcmUgZm9yIGJ1dHRvbnMsIHBhbmVscywgYW5kIGxhbmVzLiBSb3VuZGVkIG9ubHkgb24gZGV2aWNlIGZyYW1lcyBhbmQgbWVkaWEgc3RhZ2VzLjwvc3Bhbj48L2xpPgogICAgICAgICAgICA8bGk+PHRpbWU+U2hhZG93czwvdGltZT48c3Bhbj5Pbmx5IG9uIHByb2R1Y3Qgc2NyZWVuc2hvdHMsIHNvZnQgYW5kIG5hdnktdGludGVkOiA8Y29kZSBjbGFzcz0iZ3VpZGUtY29kZSI+MCAxMnB4IDMwcHggIzFmMmE0NDEwPC9jb2RlPi48L3NwYW4+PC9saT4KICAgICAgICAgICAgPGxpPjx0aW1lPk1vdGlvbjwvdGltZT48c3Bhbj5MYW5lcyBsaWZ0IDNweCBvbiBob3Zlci4gU2VjdGlvbnMgZmFkZSB1cCBvbmNlIHdpdGggPGNvZGUgY2xhc3M9Imd1aWRlLWNvZGUiPi5zZWN0aW9uLXJldmVhbDwvY29kZT4uIFJlc3BlY3QgcmVkdWNlZCBtb3Rpb24uPC9zcGFuPjwvbGk+CiAgICAgICAgPC9vbD4KICAgIDwvc2VjdGlvbj4KCiAgICA8c2VjdGlvbiBjbGFzcz0iam91cm5leS1lbmRpbmciPjxkaXYgY2xhc3M9ImNvbnRhaW5lciBqb3VybmV5LXNwbGl0Ij48ZGl2PjxwIGNsYXNzPSJqb3VybmV5LWV5ZWJyb3ciPkNsb3NpbmcgYmFuZCDCtyAuam91cm5leS1lbmRpbmc8L3A+PGgyPkJ1aWx0IGFyb3VuZCByZWFsIHF1ZXN0aW9ucy48YnI+UmVmaW5lZCB0aHJvdWdoIHJlYWwgdXNlLjwvaDI+PC9kaXY+PGRpdj48cD5FdmVyeSBsb25nIHBhZ2UgZW5kcyBvbiBuYXZ5IHdpdGggYSBzaG9ydCByZWZsZWN0aW9uIGFuZCB0aGUgdHdvIGNvbnRhY3QgYWN0aW9ucy48L3A+QGluY2x1ZGUoJ19kZW5saWUtY29udGFjdCcpPC9kaXY+PC9kaXY+PC9zZWN0aW9uPgo8L2FydGljbGU+CkBlbmRzZWN0aW9uCg==
+@extends('layouts.denlie')
+@section('title', 'Style Guide | Denlie Design')
+@section('description', 'Local-only reference for the Denlie Design brand: color, type, voice, and shared components.')
+@push('styles')
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="{{ asset('css/style-guide.css') }}">
+@endpush
+@php
+    $core = [
+        ['Deep Navy', '#1F2A44', 'Ink. Headings, body text, dark bands, the final step in a sequence.', 'deep-navy'],
+        ['Paper', '#FAF8F4', 'Default page background. Warmer than pure white.', null],
+        ['Soft Gold', '#C9A96E', 'Primary buttons, numeral underlines, premium accents. Never body text.', 'soft-gold'],
+        ['Deep Charcoal', '#1A1A1A', 'Text on gold buttons.', 'deep-charcoal'],
+        ['Soft White', '#FAFAFA', 'Text on navy.', 'soft-white'],
+        ['Muted', '#565D68', 'Eyebrows, captions, meta labels, small print.', null],
+    ];
+    $story = [
+        ['Rose', '#B46672', 'Placement path. Lane rules, timeline dots, workflow arrows.', '#F1E4E5'],
+        ['Emphasis Rose', '#93606A', 'Italic heading accents and focus rings.', null],
+        ['Slate Blue', '#4C7180', 'Scheduling path. Lane rules, dates, dots.', '#E5EDEE'],
+        ['Sand', '#EEE5D8', 'Convergence sections where two ideas meet.', '#E9DDC8'],
+        ['Bronze', '#766044', 'Italic accents on sand.', null],
+        ['Pale Gold', '#DEC49A', 'Eyebrows and arrows on navy.', null],
+        ['Blush Pink', '#E8C7C8', 'Legacy marketing sections and the short divider line.', null],
+    ];
+@endphp
+@section('content')
+<article class="journey">
+    <header class="journey-hero container">
+        <p class="journey-eyebrow">Denlie Design / Brand reference / Local only</p>
+        <h1>The Denlie <em>style guide.</em></h1>
+        <div class="journey-intro">
+            <p>Quiet paper, deep navy, a touch of gold.<br>Editorial, personal, and true.</p>
+            <div>
+                <p>Every color, type style, and shared component used on denliedesign.com, rendered with the live stylesheets. When pages disagree, <a class="journey-text-link" href="{{ route('portfolio.denlie') }}">Our story</a> is the reference.</p>
+                <nav class="guide-toc" aria-label="Style guide sections">
+                    <a href="#voice">Voice</a><a href="#logo">Logo</a><a href="#color">Color</a><a href="#type">Type</a><a href="#actions">Actions</a><a href="#story">Story components</a><a href="#media">Media</a><a href="#layout">Layout</a>
+                </nav>
+            </div>
+        </div>
+        <dl class="journey-meta"><div><dt>Brand</dt><dd>Denlie Design · Denlie platform</dd></div><div><dt>Stylesheets</dt><dd>style-mt.css · denlie.css · class-match-journey.css · project-media.css</dd></div><div><dt>Fonts</dt><dd>Playfair Display · Lato</dd></div></dl>
+    </header>
+
+    {{-- 01 Voice --}}
+    <section class="container journey-section" id="voice">
+        <div class="journey-section-heading"><p class="journey-eyebrow">01 / Voice</p><h2>Built around real questions.<br><em>Written like a person.</em></h2><p>Denlie is made by a developer who also teaches dance. Copy should sound like the conversation in the studio hallway, backed by dates and details.</p></div>
+        <div class="guide-voice">
+            <div class="placement">
+                <p class="journey-lane-label">Do</p>
+                <ul>
+                    <li>Start from the family’s question: “Which class should my child take?”</li>
+                    <li>Use first person for Dennis’s story, “your studio” for the owner.</li>
+                    <li>Cite real dates, studios, and outcomes. Specific beats impressive.</li>
+                    <li>Keep headlines short; finish with a period. <em>Italicize</em> the turn.</li>
+                    <li>Use sentence case. Name products plainly: Denlie, Denlie Class Finder, My Class Plan.</li>
+                </ul>
+            </div>
+            <div class="scheduling">
+                <p class="journey-lane-label">Avoid</p>
+                <ul>
+                    <li>Hype words: revolutionary, seamless, game-changing, cutting-edge.</li>
+                    <li>Inflated claims. Interest in a class plan is not a confirmed registration.</li>
+                    <li>Countdown or scarcity language on the platform pages.</li>
+                    <li>Exclamation marks in headings.</li>
+                    <li>“Class Match” in public copy. It was the working name.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    {{-- 02 Logo --}}
+    <section class="container journey-section pt-0" id="logo">
+        <div class="journey-section-heading"><p class="journey-eyebrow">02 / Logo</p><h2>Logo.</h2><p>The wordmark leads in the navigation at 170 × 64 (134 × 50 on phones). Give it clear space equal to the height of the “D”.</p></div>
+        <div class="guide-logos">
+            <div><img src="/images/denlie-logo-super-cropped.png" alt="Denlie wordmark"><small>Wordmark · denlie-logo-super-cropped.png · nav and documents</small></div>
+            <div><img src="/images/denlie-icon-transparent.png" alt="Denlie icon"><small>Icon · denlie-icon-transparent.png · favicons, avatars</small></div>
+            <div class="dark"><img src="/images/denlie-icon-transparent.png" alt="Denlie icon on navy"><small>Check the icon on navy before using it on dark bands.</small></div>
+        </div>
+    </section>
+
+    {{-- 03 Color --}}
+    <section class="journey-convergence" id="color">
+        <div class="container journey-section">
+            <div class="journey-section-heading"><p class="journey-eyebrow">03 / Color</p><h2>Mostly paper and ink.<br><em>Color carries meaning.</em></h2><p>Navy and paper do the work. Gold marks the action. Rose and blue are reserved for the two paths in the story, so a reader can follow them by color alone.</p></div>
+
+            <span class="guide-label">Core palette</span>
+            <div class="guide-swatches">
+                @foreach($core as [$name, $hex, $use, $class])
+                    <div class="guide-swatch"><div class="guide-swatch-chip" style="background: {{ $hex }}"></div><div><strong>{{ $name }}</strong><code>{{ $hex }}@if($class) · .{{ $class }} / .{{ $class }}-bg @endif</code><p>{{ $use }}</p></div></div>
+                @endforeach
+            </div>
+
+            <span class="guide-label">Story palette</span>
+            <div class="guide-swatches">
+                @foreach($story as [$name, $hex, $use, $tint])
+                    <div class="guide-swatch"><div class="guide-swatch-chip" style="background: {{ $tint ? "linear-gradient(90deg, $hex 62%, $tint 62%)" : $hex }}"></div><div><strong>{{ $name }}</strong><code>{{ $hex }}@if($tint) · tint {{ $tint }}@endif</code><p>{{ $use }}</p></div></div>
+                @endforeach
+            </div>
+
+            <span class="guide-label">Proportion on a typical page</span>
+            <div class="guide-ratio" role="img" aria-label="About 75% paper, 15% navy, 6% sand and tints, 4% gold">
+                <span style="flex: 75; background: #faf8f4"></span><span style="flex: 15; background: #1f2a44"></span><span style="flex: 6; background: #e9ddc8"></span><span style="flex: 4; background: #c9a96e"></span>
+            </div>
+            <p class="guide-note mt-3">Use Rose <code>#B46672</code> for lines and dots. For small text in the rose family, use Emphasis Rose <code>#93606A</code>, which reads better on paper. Gold is a fill, not a text color on light backgrounds.</p>
+        </div>
+    </section>
+
+    {{-- 04 Type --}}
+    <section class="container journey-section" id="type">
+        <div class="journey-section-heading"><p class="journey-eyebrow">04 / Typography</p><h2>Playfair to speak.<br><em>Lato to explain.</em></h2><p>Headings are Playfair Display Black with tight tracking. The italic accent switches to the regular weight in Emphasis Rose. Everything else is Lato at a generous 1.7 line height.</p></div>
+
+        <div class="guide-type-row"><small>H1 · Playfair 900<br>clamp(3.5rem, 7.4vw, 7rem)<br>tracking −0.035em</small><h1 class="m-0">Find the <em>fit.</em></h1></div>
+        <div class="guide-type-row"><small>H2 · Playfair 900<br>clamp(2.4rem, 4.2vw, 4.1rem)</small><h2>Different studios.<br>The same need for clarity.</h2></div>
+        <div class="guide-type-row"><small>H3 · Playfair 900<br>clamp(1.85rem, 2.6vw, 2.6rem)</small><h3>Better with every season.</h3></div>
+        <div class="guide-type-row"><small>Pull quote · Playfair 400<br>clamp(1.4rem, 2.3vw, 2.1rem), 1.5</small><div class="journey-intro" style="display:block"><p>“What level is my child?”</p></div></div>
+        <div class="guide-type-row"><small>Eyebrow · Lato 700<br>0.75rem, caps, 0.12em</small><p class="journey-eyebrow">02 / The ideas come together</p></div>
+        <div class="guide-type-row"><small>Date · Lato 700<br>0.75rem, caps, 0.065em</small><p class="journey-date">May–June 2024 · More than a result</p></div>
+        <div class="guide-type-row"><small>Lead · Lato 400<br>1.08–1.1rem, 1.7</small><p style="font-size:1.1rem">I built tools to answer each question for real dance studios. Over years of feedback, those projects grew together.</p></div>
+        <div class="guide-type-row"><small>Body · Lato 400<br>1rem, 1.7</small><p>Families could narrow the options, choose favorites, and keep a useful shortlist. Staff could supply the schedule through a spreadsheet.</p></div>
+        <div class="guide-type-row"><small>Small · Lato 400<br>0.78rem, Muted</small><p class="journey-small">Current product screenshots, October 2026.</p></div>
+        <p class="guide-note mt-4">Older marketing pages use the fixed scale in style-mt.css (<code>.font-sm</code> 17.5px, <code>.font-md</code> 22.25px, <code>.font-lg</code> 44.5px, <code>.font-xl</code> 63px). New pages should use the fluid story sizes above.</p>
+    </section>
+
+    {{-- 05 Actions --}}
+    <section class="container journey-section pt-0" id="actions">
+        <div class="journey-section-heading"><p class="journey-eyebrow">05 / Actions</p><h2>Buttons and links.</h2><p>One gold button per view leads. Square corners, no shadow. Text links are bold with a 1px rule, and end with an arrow that says where they go.</p></div>
+        <span class="guide-label">On paper</span>
+        <div class="guide-row">
+            <a href="{{ route('denlie.platform') }}" class="denlie-button soft-gold-bg deep-charcoal">Explore Denlie →</a>
+            <a href="#actions" class="denlie-button deep-navy-bg soft-white">Book a call with us</a>
+            <a href="#actions" class="journey-text-link">Follow the story <span aria-hidden="true">↓</span></a>
+            <a href="#actions" class="journey-text-link">Visit MDU Levels ↗</a>
+        </div>
+        <p class="guide-note mt-3"><code>↓</code> jumps within the page · <code>→</code> goes to another Denlie page · <code>↗</code> leaves the site or opens a new tab.</p>
+        <span class="guide-label">On navy</span>
+        <div class="guide-panel navy">
+            <p class="journey-eyebrow">The thread through it all</p>
+            @include('_denlie-contact')
+        </div>
+        <span class="guide-label">Navigation</span>
+        <div class="denlie-global-links justify-content-start" style="background:#fff;border:1px solid #e1d9d6;padding:10px 24px">
+            <a href="#actions">How Denlie works</a><a href="#actions" aria-current="page">Our story</a><a href="#actions" class="denlie-contact-link">Book a call</a>
+        </div>
+        <p class="guide-note mt-3">Current page gets a 2px <code>#9C7540</code> underline. Focus rings are 3px Emphasis Rose with a 6px offset.</p>
+    </section>
+
+    {{-- 06 Story components --}}
+    <section class="journey-convergence" id="story">
+        <div class="container journey-section">
+            <div class="journey-section-heading"><p class="journey-eyebrow">06 / Story components</p><h2>The signature pieces.</h2><p>These came from Our story and are the most recognizable parts of the brand. Add <code class="guide-code">.placement</code> or <code class="guide-code">.scheduling</code> to any of them to set the lane color.</p></div>
+
+            <span class="guide-label">Path map · .journey-map</span>
+            <div class="journey-map px-0 pb-0">
+                <div class="journey-map-lanes">
+                    <a href="#story" class="journey-map-lane placement"><span>THE PLACEMENT PATH</span><strong>Level Placement</strong><span class="journey-map-arrow" aria-hidden="true">↓</span><strong>Ascension</strong><small>Private results → personal guidance</small></a>
+                    <a href="#story" class="journey-map-lane scheduling"><span>THE SCHEDULING PATH</span><strong>Family Flex</strong><span class="journey-map-arrow" aria-hidden="true">↓</span><strong>Refinements</strong><small>Family preferences → a useful shortlist</small></a>
+                </div>
+                <div class="journey-join" aria-hidden="true"></div>
+                <a href="#story" class="journey-map-merge"><small>THE IDEAS MEET</small><strong>MDU Levels</strong><span>Placement + the actual class schedule</span></a>
+                <div class="journey-stem" aria-hidden="true"></div>
+                <a href="#story" class="journey-map-final"><strong>Denlie</strong><span>A personalized studio website, built around the family</span><span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="container journey-section">
+        <span class="guide-label mt-0">Timeline lanes · .journey-lane + .journey-entry</span>
+        <div class="journey-lanes">
+            <div class="journey-lane placement">
+                <p class="journey-lane-label">Studio name · City, ST</p>
+                <section class="journey-entry">
+                    <p class="journey-date">May 2020 · The foundation</p>
+                    <h3>Level Placement</h3>
+                    <p>Each entry has a date line, a heading, and a short paragraph. A dot marks it on the lane.</p>
+                    <div class="journey-workflow" aria-label="Example workflow"><span>Register with studio email</span><span aria-hidden="true">↓</span><span>Match the family’s records</span><span aria-hidden="true">↓</span><span>View private placements</span></div>
+                    <p class="journey-small">Workflow · .journey-workflow</p>
+                    <p class="journey-takeaway"><strong>The idea that carried forward</strong>Takeaway · .journey-takeaway. One sentence the reader should remember.</p>
+                </section>
+            </div>
+            <div class="journey-lane scheduling">
+                <p class="journey-lane-label">Studio name · City, ST</p>
+                <section class="journey-entry">
+                    <p class="journey-date">2024–2026 · Learning after launch</p>
+                    <h3>Better with every season.</h3>
+                    <ol class="journey-milestones">
+                        <li><time>March 2025</time><span>Milestones · .journey-milestones. Dated, past tense, one change each.</span></li>
+                        <li><time>June 2025</time><span>The date picks up the lane color.</span></li>
+                    </ol>
+                    <p class="journey-takeaway"><strong>The idea that carried forward</strong>Takeaways use the lane’s tint.</p>
+                </section>
+            </div>
+        </div>
+
+        <span class="guide-label">Principles · .journey-principles</span>
+        <div class="journey-principles mt-0">
+            <div><span>01</span><h3>Personal to the family.</h3><p>Numbered in gold, three across, a short heading ending in a period.</p></div>
+            <div><span>02</span><h3>Practical for their week.</h3><p>One or two sentences of support.</p></div>
+            <div><span>03</span><h3>Manageable for the studio.</h3><p>Stacks to one column on phones.</p></div>
+        </div>
+
+        <span class="guide-label">Disclosure · .journey-details</span>
+        <details class="journey-details"><summary>See the studio side of Denlie <span aria-hidden="true">+</span></summary><p class="pb-3">Secondary detail stays folded away. The plus turns into a close mark when open.</p></details>
+    </section>
+
+    {{-- 07 Media --}}
+    <section class="container journey-section pt-0" id="media">
+        <div class="journey-section-heading"><p class="journey-eyebrow">07 / Media</p><h2>Show the real product.</h2><p>Screenshots sit in CSS device frames on a warm stage, with a caption that says what the reader is seeing and when it was captured. Use <code class="guide-code">&lt;x-project-media&gt;</code>.</p></div>
+        <div class="journey-product-pair">
+            <x-project-media device="phone" image="/images/journey/mdu-placement-mobile.jpg" alt="A placement result on a phone" caption="device=&quot;phone&quot; · personal results, mobile flows." />
+            <x-project-media device="laptop" image="/images/denlie/25-class-finder-desktop.webp" alt="Denlie Class Finder alongside My Class Plan" caption="device=&quot;laptop&quot; · hero and flagship screens." />
+        </div>
+        <x-project-media image="/images/denlie/27-selected-class-plan.webp" alt="Matching classes with a saved class plan" label="Denlie" caption="device=&quot;browser&quot; (default) · supporting screens, with a label in the bar." />
+    </section>
+
+    {{-- 08 Layout --}}
+    <section class="container journey-section pt-0" id="layout">
+        <div class="journey-section-heading"><p class="journey-eyebrow">08 / Layout and spacing</p><h2>Room to breathe.</h2><p>Bootstrap’s container sets the width. Sections are separated by space and by full-width color bands, not by boxes or rounded cards.</p></div>
+        <div class="guide-spacing" aria-hidden="true">
+            @foreach([6 => 'Small gap', 28 => 'Paragraph block', 40 => 'Grid gap', 70 => 'Split gap', 84 => 'Section'] as $px => $label)
+                <div><span style="width: {{ $px }}px; height: {{ $px }}px"></span>{{ $px }}px<br>{{ $label }}</div>
+            @endforeach
+        </div>
+        <ol class="journey-milestones mt-5">
+            <li><time>Sections</time><span>84px top and bottom on desktop, 55px on phones. Alternate paper, sand, and a final navy band.</span></li>
+            <li><time>Splits</time><span>Two equal columns with a 70px gap: heading on the left, prose on the right. One column below 768px.</span></li>
+            <li><time>Corners</time><span>Square for buttons, panels, and lanes. Rounded only on device frames and media stages.</span></li>
+            <li><time>Shadows</time><span>Only on product screenshots, soft and navy-tinted: <code class="guide-code">0 12px 30px #1f2a4410</code>.</span></li>
+            <li><time>Motion</time><span>Lanes lift 3px on hover. Sections fade up once with <code class="guide-code">.section-reveal</code>. Respect reduced motion.</span></li>
+        </ol>
+    </section>
+
+    <section class="journey-ending"><div class="container journey-split"><div><p class="journey-eyebrow">Closing band · .journey-ending</p><h2>Built around real questions.<br>Refined through real use.</h2></div><div><p>Every long page ends on navy with a short reflection and the two contact actions.</p>@include('_denlie-contact')</div></div></section>
+</article>
+@endsection

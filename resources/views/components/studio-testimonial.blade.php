@@ -1,1 +1,10 @@
-QHByb3BzKFsnc3R1ZGlvJywgJ3N0YXRlJywgJ2xvZ28nLCAnc2Nyb2xsJywgJ3F1b3RlJ10pCjxkaXYgY2xhc3M9ImpvdXJuZXktdGVzdGltb25pYWwgc2VjdGlvbi1yZXZlYWwiPgogICAgPHgtcHJvamVjdC1tZWRpYSA6aW1hZ2U9IicvaW1hZ2VzL3Njcm9sbC0nIC4gJHNjcm9sbCAuICcuZ2lmJyIgOmFsdD0iJHN0dWRpbyAuICcgd2Vic2l0ZSBzY3JvbGxpbmcgZnJvbSB0b3AgdG8gYm90dG9tJyIgOmxhYmVsPSIkc3R1ZGlvIiA6Y2FwdGlvbj0iJ1RoZSAnIC4gJHN0dWRpbyAuICcgd2Vic2l0ZS4nIiAvPgogICAgPGJsb2NrcXVvdGUgY2xhc3M9Im0tMCI+CiAgICAgICAgPGltZyBzcmM9Ii9pbWFnZXMvbG9nby17eyAkbG9nbyB9fS5wbmciIGFsdD0iIiBjbGFzcz0iam91cm5leS10ZXN0aW1vbmlhbC1sb2dvIiBsb2FkaW5nPSJsYXp5Ij4KICAgICAgICA8cCBjbGFzcz0iam91cm5leS1leWVicm93IG1iLTAiPnt7ICRzdGF0ZSB9fTwvcD4KICAgICAgICA8aDI+e3sgJHN0dWRpbyB9fTwvaDI+CiAgICAgICAgPHAgY2xhc3M9ImpvdXJuZXktcXVvdGUiPuKAnHt7ICRxdW90ZSB9feKAnTwvcD4KICAgIDwvYmxvY2txdW90ZT4KPC9kaXY+Cg==
+@props(['studio', 'state', 'logo', 'scroll', 'quote'])
+<div class="journey-testimonial section-reveal">
+    <x-project-media :image="'/images/scroll-' . $scroll . '.gif'" :alt="$studio . ' website scrolling from top to bottom'" :label="$studio" :caption="'The ' . $studio . ' website.'" />
+    <blockquote class="m-0">
+        <img src="/images/logo-{{ $logo }}.png" alt="" class="journey-testimonial-logo" loading="lazy">
+        <p class="journey-eyebrow mb-0">{{ $state }}</p>
+        <h2>{{ $studio }}</h2>
+        <p class="journey-quote">“{{ $quote }}”</p>
+    </blockquote>
+</div>

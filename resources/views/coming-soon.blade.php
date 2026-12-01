@@ -1,1 +1,41 @@
-QGV4dGVuZHMoJ2xheW91dHMuZGVubGllJykKQHNlY3Rpb24oJ3RpdGxlJywgJ1RoZSBEZW5saWUgU3R1ZGlvIEVucm9sbG1lbnQgU3lzdGVtIHwgRGFuY2UgU3R1ZGlvcycpCkBzZWN0aW9uKCdkZXNjcmlwdGlvbicsICdIZWxwIGZhbWlsaWVzIGZpbmQgY2xhc3NlcyB0aGF0IGZpdCB0aGVpciBzY2hlZHVsZSBhbmQgZ2l2ZSB5b3VyIHN0dWRpbyB0ZWFtIGEgY2xlYXIgc3RhcnRpbmcgcG9pbnQgZm9yIGZvbGxvdy11cC4nKQpAc2VjdGlvbignY29udGVudCcpCjxhcnRpY2xlIGNsYXNzPSJqb3VybmV5Ij4KICAgIDxoZWFkZXIgY2xhc3M9ImpvdXJuZXktaGVybyBjb250YWluZXIiPgogICAgICAgIDxwIGNsYXNzPSJqb3VybmV5LWV5ZWJyb3ciPkRlbmxpZSBEZXNpZ24gLyBQZXJzb25hbGl6ZWQgZGFuY2Ugc3R1ZGlvIHdlYnNpdGVzPC9wPgogICAgICAgIDxoMT5IZWxwIGZhbWlsaWVzIGZpbmQgdGhlaXIgPGVtPm5leHQgY2xhc3MuPC9lbT48L2gxPgogICAgICAgIDxkaXYgY2xhc3M9ImpvdXJuZXktaW50cm8iPgogICAgICAgICAgICA8cD7igJxXaGljaCBjbGFzcyBzaG91bGQgbXkgY2hpbGQgdGFrZT/igJ08L3A+CiAgICAgICAgICAgIDxkaXY+CiAgICAgICAgICAgICAgICA8cD5EZW5saWUgdHVybnMgeW91ciBzdHVkaW8gd2Vic2l0ZSBpbnRvIGEgcGxhY2Ugd2hlcmUgZXZlcnkgZmFtaWx5IGNhbiBhbnN3ZXIgdGhhdCBxdWVzdGlvbiwgYnkgYWdlLCBsZXZlbCwgYW5kIGF2YWlsYWJpbGl0eS48L3A+CiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzPSJqb3VybmV5LWhlcm8tYWN0aW9ucyI+CiAgICAgICAgICAgICAgICAgICAgPGEgaHJlZj0ie3sgcm91dGUoJ2RlbmxpZS5wbGF0Zm9ybScpIH19IiBjbGFzcz0iZGVubGllLWJ1dHRvbiBzb2Z0LWdvbGQtYmcgZGVlcC1jaGFyY29hbCI+U2VlIGhvdyBEZW5saWUgd29ya3Mg4oaSPC9hPgogICAgICAgICAgICAgICAgICAgIDxhIGhyZWY9Int7IHJvdXRlKCdwb3J0Zm9saW8uZGVubGllJykgfX0iIGNsYXNzPSJqb3VybmV5LXRleHQtbGluayI+UmVhZCBvdXIgc3Rvcnkg4oaSPC9hPgogICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgPC9oZWFkZXI+CgogICAgPGRpdiBjbGFzcz0iY29udGFpbmVyIj4KICAgICAgICA8ZmlndXJlIGNsYXNzPSJqb3VybmV5LXBob3RvIj48aW1nIHNyYz0iL2ltYWdlcy9mbHVpZC1mcmFtZXMtbGFuZHNjYXBlLW91dGRvb3JzLmpwZyIgd2lkdGg9IjM2MDAiIGhlaWdodD0iMjQwMCIgYWx0PSJEYW5jZXIgYmFsYW5jaW5nIGFnYWluc3QgYSBjaXR5IHNreWxpbmUiPjwvZmlndXJlPgogICAgPC9kaXY+CgogICAgPHNlY3Rpb24gY2xhc3M9ImpvdXJuZXktY29udmVyZ2VuY2UgbXQtNSI+CiAgICAgICAgPGRpdiBjbGFzcz0iY29udGFpbmVyIGpvdXJuZXktc2VjdGlvbiI+CiAgICAgICAgICAgIDxwIGNsYXNzPSJqb3VybmV5LWV5ZWJyb3ciPjAxIC8gVGhlIERlbmxpZSBTdHVkaW8gRW5yb2xsbWVudCBTeXN0ZW08L3A+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9ImpvdXJuZXktc3BsaXQiPgogICAgICAgICAgICAgICAgPGRpdj48aDI+T25lIHdlYnNpdGUuPGJyPjxlbT5QZXJzb25hbCB0byBldmVyeSBmYW1pbHkuPC9lbT48L2gyPjwvZGl2PgogICAgICAgICAgICAgICAgPGRpdj4KICAgICAgICAgICAgICAgICAgICA8cD5XaXRoIERlbmxpZSBDbGFzcyBGaW5kZXIsIHBhcmVudHMgY2FuIGZpbmQgY2xhc3NlcyBieSBhZ2UsIGxldmVsLCBhbmQgYXZhaWxhYmlsaXR5LiBXaGVuIGEgZmFtaWx5IHNhdmVzIGEgcGxhbiwgeW91ciB0ZWFtIHNlZXMgZXhhY3RseSB3aGF0IHRoZXnigJlyZSBpbnRlcmVzdGVkIGluLjwvcD4KICAgICAgICAgICAgICAgICAgICA8YSBocmVmPSJ7eyByb3V0ZSgnZGVubGllLnBsYXRmb3JtJykgfX0iIGNsYXNzPSJqb3VybmV5LXRleHQtbGluayI+RXhwbG9yZSBEZW5saWUg4oaSPC9hPgogICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8eC1wcm9qZWN0LW1lZGlhIGRldmljZT0ibGFwdG9wIiBpbWFnZT0iL2ltYWdlcy9kZW5saWUvMjUtY2xhc3MtZmluZGVyLWRlc2t0b3Aud2VicCIgYWx0PSJEZW5saWUgQ2xhc3MgRmluZGVyIGJlc2lkZSBhIGZhbWlseeKAmXMgY2xhc3MgcGxhbiIgbGFiZWw9IkRlbmxpZSBDbGFzcyBGaW5kZXIiIGNhcHRpb249IkZhbWlsaWVzIGNhbiBjb21wYXJlIGNsYXNzZXMgYW5kIHNhdmUgdGhlaXIgY2hvaWNlcy4iIC8+CiAgICAgICAgPC9kaXY+CiAgICA8L3NlY3Rpb24+CgogICAgPHNlY3Rpb24gY2xhc3M9ImpvdXJuZXktZW5kaW5nIiBpZD0ic3R1ZGlvLWludGVyZXN0Ij48ZGl2IGNsYXNzPSJjb250YWluZXIgam91cm5leS1zcGxpdCI+PGRpdj48cCBjbGFzcz0iam91cm5leS1leWVicm93Ij5MZXTigJlzIHRhbGs8L3A+PGgyPkNvdWxkIERlbmxpZSBoZWxwIHlvdXIgc3R1ZGlvPzwvaDI+PC9kaXY+PGRpdj48cD5J4oCZbSBhIGRldmVsb3BlciBhbmQgZGFuY2UgZWR1Y2F0b3IuIFRlbGwgbWUgaG93IGZhbWlsaWVzIGZpbmQgY2xhc3NlcyBhdCB5b3VyIHN0dWRpbyB0b2RheSwgYW5kIEnigJlsbCBzaG93IHlvdSB3aGF0IERlbmxpZSBjb3VsZCBsb29rIGxpa2UgZm9yIHlvdS48L3A+QGluY2x1ZGUoJ19kZW5saWUtY29udGFjdCcpPC9kaXY+PC9kaXY+PC9zZWN0aW9uPgo8L2FydGljbGU+CkBlbmRzZWN0aW9uCg==
+@extends('layouts.denlie')
+@section('title', 'The Denlie Studio Enrollment System | Dance Studios')
+@section('description', 'Help families find classes that fit their schedule and give your studio team a clear starting point for follow-up.')
+@section('content')
+<article class="journey">
+    <header class="journey-hero container">
+        <p class="journey-eyebrow">Denlie Design / Personalized dance studio websites</p>
+        <h1>Help families find their <em>next class.</em></h1>
+        <div class="journey-intro">
+            <p>“Which class should my child take?”</p>
+            <div>
+                <p>Denlie turns your studio website into a place where every family can answer that question, by age, level, and availability.</p>
+                <div class="journey-hero-actions">
+                    <a href="{{ route('denlie.platform') }}" class="denlie-button soft-gold-bg deep-charcoal">See how Denlie works →</a>
+                    <a href="{{ route('portfolio.denlie') }}" class="journey-text-link">Read our story →</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <figure class="journey-photo"><img src="/images/fluid-frames-landscape-outdoors.jpg" width="3600" height="2400" alt="Dancer balancing against a city skyline"></figure>
+    </div>
+
+    <section class="journey-convergence mt-5">
+        <div class="container journey-section">
+            <p class="journey-eyebrow">01 / The Denlie Studio Enrollment System</p>
+            <div class="journey-split">
+                <div><h2>One website.<br><em>Personal to every family.</em></h2></div>
+                <div>
+                    <p>With Denlie Class Finder, parents can find classes by age, level, and availability. When a family saves a plan, your team sees exactly what they’re interested in.</p>
+                    <a href="{{ route('denlie.platform') }}" class="journey-text-link">Explore Denlie →</a>
+                </div>
+            </div>
+            <x-project-media device="laptop" image="/images/denlie/25-class-finder-desktop.webp" alt="Denlie Class Finder beside a family’s class plan" label="Denlie Class Finder" caption="Families can compare classes and save their choices." />
+        </div>
+    </section>
+
+    <section class="journey-ending" id="studio-interest"><div class="container journey-split"><div><p class="journey-eyebrow">Let’s talk</p><h2>Could Denlie help your studio?</h2></div><div><p>I’m a developer and dance educator. Tell me how families find classes at your studio today, and I’ll show you what Denlie could look like for you.</p>@include('_denlie-contact')</div></div></section>
+</article>
+@endsection

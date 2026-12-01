@@ -1,1 +1,21 @@
-QHByb3BzKFsnaW1hZ2UnLCAnYWx0JywgJ2NhcHRpb24nLCAnZGV2aWNlJyA9PiAnYnJvd3NlcicsICd2aWRlbycgPT4gbnVsbCwgJ2xhYmVsJyA9PiAnUHJvZHVjdCBzY3JlZW5zaG90J10pCkBwaHAoJHNpemUgPSBnZXRpbWFnZXNpemUocHVibGljX3BhdGgobHRyaW0oJGltYWdlLCAnLycpKSkpCjxmaWd1cmUge3sgJGF0dHJpYnV0ZXMtPmNsYXNzKFsncHJvamVjdC1tZWRpYScsICdwcm9qZWN0LW1lZGlhLS0nIC4gJGRldmljZV0pIH19PgogICAgPGRpdiBjbGFzcz0icHJvamVjdC1tZWRpYS1zdGFnZSI+CiAgICAgICAgPGRpdiBjbGFzcz0icHJvamVjdC1kZXZpY2UiPgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJwcm9qZWN0LWRldmljZS1iYXIiIGFyaWEtaGlkZGVuPSJ0cnVlIj48c3Bhbj48L3NwYW4+PHNwYW4+PC9zcGFuPjxzcGFuPjwvc3Bhbj48c21hbGw+e3sgJGxhYmVsIH19PC9zbWFsbD48L2Rpdj4KICAgICAgICAgICAgPGRpdiBjbGFzcz0icHJvamVjdC1kZXZpY2Utc2NyZWVuIj4KICAgICAgICAgICAgICAgIEBpZigkdmlkZW8pCiAgICAgICAgICAgICAgICAgICAgPHZpZGVvIGNvbnRyb2xzIG11dGVkIHBsYXlzaW5saW5lIHByZWxvYWQ9Im5vbmUiIHBvc3Rlcj0ie3sgJGltYWdlIH19IiBhcmlhLWxhYmVsPSJ7eyAkYWx0IH19LiBTaWxlbnQgd2Fsa3Rocm91Z2guIj4KICAgICAgICAgICAgICAgICAgICAgICAgPHNvdXJjZSBzcmM9Int7ICR2aWRlbyB9fT92PXt7IGZpbGVtdGltZShwdWJsaWNfcGF0aChsdHJpbSgkdmlkZW8sICcvJykpKSB9fSIgdHlwZT0idmlkZW8vbXA0Ij4KICAgICAgICAgICAgICAgICAgICAgICAgPGEgaHJlZj0ie3sgJHZpZGVvIH19Ij5XYXRjaCB0aGUgd2Fsa3Rocm91Z2g8L2E+CiAgICAgICAgICAgICAgICAgICAgPC92aWRlbz4KICAgICAgICAgICAgICAgIEBlbHNlCiAgICAgICAgICAgICAgICAgICAgPGEgaHJlZj0ie3sgJGltYWdlIH19IiB0YXJnZXQ9Il9ibGFuayIgcmVsPSJub29wZW5lciIgYXJpYS1sYWJlbD0ie3sgJGFsdCB9fSDigJQgdmlldyBmdWxsIHNpemUiPjxpbWcgc3JjPSJ7eyAkaW1hZ2UgfX0iIGFsdD0ie3sgJGFsdCB9fSIgd2lkdGg9Int7ICRzaXplWzBdIH19IiBoZWlnaHQ9Int7ICRzaXplWzFdIH19IiBsb2FkaW5nPSJsYXp5IiBkZWNvZGluZz0iYXN5bmMiPjwvYT4KICAgICAgICAgICAgICAgIEBlbmRpZgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgICBAaWYoJGRldmljZSA9PT0gJ2xhcHRvcCcpPGRpdiBjbGFzcz0icHJvamVjdC1sYXB0b3AtYmFzZSIgYXJpYS1oaWRkZW49InRydWUiPjwvZGl2PkBlbmRpZgogICAgPC9kaXY+CiAgICA8ZmlnY2FwdGlvbj57eyAkY2FwdGlvbiB9fSBAaWYoJHZpZGVvKTxzcGFuIGNsYXNzPSJwcm9qZWN0LW1lZGlhLWhpbnQiPlByZXNzIHBsYXkgZm9yIGEgc2hvcnQsIHNpbGVudCB3YWxrdGhyb3VnaC48L3NwYW4+QGVsc2U8YSBocmVmPSJ7eyAkaW1hZ2UgfX0iIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIj5WaWV3IGZ1bGwgc2l6ZSDihpc8L2E+QGVuZGlmPC9maWdjYXB0aW9uPgo8L2ZpZ3VyZT4K
+@props(['image', 'alt', 'caption', 'device' => 'browser', 'video' => null, 'label' => 'Product screenshot'])
+@php($size = getimagesize(public_path(ltrim($image, '/'))))
+<figure {{ $attributes->class(['project-media', 'project-media--' . $device]) }}>
+    <div class="project-media-stage">
+        <div class="project-device">
+            <div class="project-device-bar" aria-hidden="true"><span></span><span></span><span></span><small>{{ $label }}</small></div>
+            <div class="project-device-screen">
+                @if($video)
+                    <video controls muted playsinline preload="none" poster="{{ $image }}" aria-label="{{ $alt }}. Silent walkthrough.">
+                        <source src="{{ $video }}?v={{ filemtime(public_path(ltrim($video, '/'))) }}" type="video/mp4">
+                        <a href="{{ $video }}">Watch the walkthrough</a>
+                    </video>
+                @else
+                    <a href="{{ $image }}" target="_blank" rel="noopener" aria-label="{{ $alt }} — view full size"><img src="{{ $image }}" alt="{{ $alt }}" width="{{ $size[0] }}" height="{{ $size[1] }}" loading="lazy" decoding="async"></a>
+                @endif
+            </div>
+        </div>
+        @if($device === 'laptop')<div class="project-laptop-base" aria-hidden="true"></div>@endif
+    </div>
+    <figcaption>{{ $caption }} @if($video)<span class="project-media-hint">Press play for a short, silent walkthrough.</span>@else<a href="{{ $image }}" target="_blank" rel="noopener">View full size ↗</a>@endif</figcaption>
+</figure>

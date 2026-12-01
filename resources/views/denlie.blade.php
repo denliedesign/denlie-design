@@ -1,1 +1,75 @@
-QGV4dGVuZHMoJ2xheW91dHMuZGVubGllJykKQHNlY3Rpb24oJ3RpdGxlJywgJ1RoZSBEZW5saWUgU3R1ZGlvIEVucm9sbG1lbnQgU3lzdGVtIHwgRGVubGllJykKQHNlY3Rpb24oJ2Rlc2NyaXB0aW9uJywgJ0hlbHAgZmFtaWxpZXMgZmluZCB0aGVpciBuZXh0IGNsYXNzIHdpdGggRGVubGllIENsYXNzIEZpbmRlciBhbmQgZm9sbG93IHVwIG9uIHRoZWlyIGNsYXNzIHBsYW5zLicpCkBzZWN0aW9uKCdjb250ZW50JykKPGFydGljbGUgY2xhc3M9ImpvdXJuZXkiPgogICAgPGhlYWRlciBjbGFzcz0iY29udGFpbmVyIGRlbmxpZS1wcm9kdWN0LWhlcm8iPgogICAgICAgIDxkaXY+CiAgICAgICAgICAgIDxwIGNsYXNzPSJqb3VybmV5LWV5ZWJyb3ciPlRoZSBEZW5saWUgU3R1ZGlvIEVucm9sbG1lbnQgU3lzdGVtPC9wPgogICAgICAgICAgICA8aDE+RGVubGllLjwvaDE+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9ImpvdXJuZXktaW50cm8gZC1ibG9jayI+PHA+WW91ciBzdHVkaW8gd2Vic2l0ZS48YnI+PGVtPlBlcnNvbmFsIHRvIGV2ZXJ5IGZhbWlseS48L2VtPjwvcD48L2Rpdj4KICAgICAgICAgICAgPGEgaHJlZj0iI2ZhbWlsaWVzIiBjbGFzcz0iam91cm5leS10ZXh0LWxpbmsiPkV4cGxvcmUgRGVubGllIDxzcGFuIGFyaWEtaGlkZGVuPSJ0cnVlIj7ihpM8L3NwYW4+PC9hPgogICAgICAgIDwvZGl2PgogICAgICAgIDx4LXByb2plY3QtbWVkaWEgZGV2aWNlPSJsYXB0b3AiIGltYWdlPSIvaW1hZ2VzL2RlbmxpZS8yMy1ob21lcGFnZS1kZXNrdG9wLndlYnAiIGFsdD0iQSBzdHVkaW8tYnJhbmRlZCBEZW5saWUgd2Vic2l0ZSIgY2FwdGlvbj0iWW91ciBzdHVkaW/igJlzIGlkZW50aXR5LiBBIGNvbm5lY3RlZCBmYW1pbHkgZXhwZXJpZW5jZS4iIC8+CiAgICA8L2hlYWRlcj4KCiAgICA8c2VjdGlvbiBjbGFzcz0iY29udGFpbmVyIGpvdXJuZXktc2VjdGlvbiBzZWN0aW9uLXJldmVhbCIgaWQ9ImZhbWlsaWVzIj4KICAgICAgICA8ZGl2IGNsYXNzPSJqb3VybmV5LXNlY3Rpb24taGVhZGluZyI+PHAgY2xhc3M9ImpvdXJuZXktZXllYnJvdyI+MDEgLyBGb3IgZmFtaWxpZXM8L3A+PGgyPlR3byBraW5kcyBvZiBmYW1pbGllcy48YnI+PGVtPk9uZSBwbGFjZSB0byBzdGFydC48L2VtPjwvaDI+PHA+TmV3IGZhbWlsaWVzIGV4cGxvcmUgeW91ciBjbGFzc2VzLiBSZXR1cm5pbmcgZmFtaWxpZXMgYnJpbmcgdGhlaXIgcGxhY2VtZW50LiBCb3RoIGVuZCB1cCB3aXRoIGEgcGxhbiB0aGV5IGNhbiBhY3Qgb24uPC9wPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImpvdXJuZXktbGFuZXMiPgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJqb3VybmV5LWxhbmUgc2NoZWR1bGluZyI+CiAgICAgICAgICAgICAgICA8cCBjbGFzcz0iam91cm5leS1sYW5lLWxhYmVsIj5OZXcgZmFtaWxpZXM8L3A+CiAgICAgICAgICAgICAgICA8c2VjdGlvbiBjbGFzcz0iam91cm5leS1lbnRyeSI+CiAgICAgICAgICAgICAgICAgICAgPGgzPkZpbmQgYSBmaXJzdCBjbGFzczwvaDM+CiAgICAgICAgICAgICAgICAgICAgPHA+RGVubGllIENsYXNzIEZpbmRlciBmaWx0ZXJzIHlvdXIgc2NoZWR1bGUgYnkgYWdlLCBkYW5jZSBzdHlsZSwgYW5kIGF2YWlsYWJsZSBkYXlzLjwvcD4KICAgICAgICAgICAgICAgIDwvc2VjdGlvbj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9ImpvdXJuZXktbGFuZSBwbGFjZW1lbnQiPgogICAgICAgICAgICAgICAgPHAgY2xhc3M9ImpvdXJuZXktbGFuZS1sYWJlbCI+UmV0dXJuaW5nIGZhbWlsaWVzPC9wPgogICAgICAgICAgICAgICAgPHNlY3Rpb24gY2xhc3M9ImpvdXJuZXktZW50cnkiPgogICAgICAgICAgICAgICAgICAgIDxoMz5Vc2UgYSBkYW5jZXLigJlzIHBsYWNlbWVudDwvaDM+CiAgICAgICAgICAgICAgICAgICAgPHA+UmV0dXJuaW5nIGRhbmNlcnMgc2VlIGNsYXNzZXMgdGhhdCBmaXQgdGhlaXIgcGxhY2VtZW50IGFuZCBzY2hlZHVsZS48L3A+CiAgICAgICAgICAgICAgICA8L3NlY3Rpb24+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImpvdXJuZXktc3BsaXQgbXQtNSBhbGlnbi1pdGVtcy1jZW50ZXIiPgogICAgICAgICAgICA8ZGl2PjxoMj5Db21wYXJlIGNsYXNzZXMuPC9oMj48cD5GaWx0ZXIgYnkgc2Vhc29uLCBhZ2UsIHN0eWxlLCBhbmQgZGF5LjwvcD48cD5TZWUgbWF0Y2hpbmcgY2xhc3NlcyB3aXRoIHRpbWVzLCB0ZWFjaGVycywgYW5kIGxvY2F0aW9ucy48L3A+PC9kaXY+CiAgICAgICAgICAgIDx4LWRlbmxpZS1zY3JlZW4gZmlsZT0iMjUtY2xhc3MtZmluZGVyLWRlc2t0b3Aud2VicCIgYWx0PSJEZW5saWUgQ2xhc3MgRmluZGVyIHNob3dpbmcgc2Vhc29uIGFuZCBhZ2UgZmlsdGVycyBhbG9uZ3NpZGUgTXkgQ2xhc3MgUGxhbiIgY2FwdGlvbj0iQ29tcGFyZSBjbGFzc2VzIGFuZCBidWlsZCBhIGZhbWlseSBwbGFuLiIgLz4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJqb3VybmV5LXNwbGl0IG10LTUgYWxpZ24taXRlbXMtY2VudGVyIj4KICAgICAgICAgICAgPHgtZGVubGllLXNjcmVlbiBmaWxlPSIyNy1zZWxlY3RlZC1jbGFzcy1wbGFuLndlYnAiIGFsdD0iTWF0Y2hpbmcgY2xhc3NlcyBmb3IgYWdlIGZvdXIgb24gTW9uZGF5LCB3aXRoIHR3byBjbGFzc2VzIGFkZGVkIHRvIE15IENsYXNzIFBsYW4iIGNhcHRpb249Ik1hdGNoaW5nIHJlc3VsdHMgYW5kIHNlbGVjdGVkIGNsYXNzZXMgc3RheSB0b2dldGhlci4iIC8+CiAgICAgICAgICAgIDxkaXY+PGgyPlNhdmUgYSBjbGFzcyBwbGFuLjwvaDI+PHA+RmFtaWxpZXMgY2FuIHNhdmUgdGhlaXIgc2VsZWN0aW9ucyBhbmQgZW1haWwgdGhlIHBsYW4gdG8gdGhlbXNlbHZlcywgd2l0aCBhIGNvcHkgZm9yIHlvdXIgdGVhbS48L3A+PC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICA8L3NlY3Rpb24+CgogICAgPHNlY3Rpb24gY2xhc3M9ImpvdXJuZXktY29udmVyZ2VuY2UiIGlkPSJzdHVkaW8tdGVhbSI+CiAgICAgICAgPGRpdiBjbGFzcz0iY29udGFpbmVyIGpvdXJuZXktc2VjdGlvbiBzZWN0aW9uLXJldmVhbCI+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9ImpvdXJuZXktc2VjdGlvbi1oZWFkaW5nIj48cCBjbGFzcz0iam91cm5leS1leWVicm93Ij4wMiAvIEZvciB5b3VyIHN0dWRpbyB0ZWFtPC9wPjxoMj5IZWxwIHlvdXIgYWRtaW4gdGVhbS48L2gyPjwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJqb3VybmV5LXByaW5jaXBsZXMgam91cm5leS1wcmluY2lwbGVzLS1wYWlyIG10LTAiPgogICAgICAgICAgICAgICAgPGRpdj48c3Bhbj4wMTwvc3Bhbj48aDM+QnJpbmcgeW91ciBzY2hlZHVsZS48L2gzPjxwPkltcG9ydCBjbGFzcyBkYXRhLiBSZXZpZXcgaXQuIFB1Ymxpc2ggdGhlIHNjaGVkdWxlIGZhbWlsaWVzIHdpbGwgdXNlLjwvcD48L2Rpdj4KICAgICAgICAgICAgICAgIDxkaXY+PHNwYW4+MDI8L3NwYW4+PGgzPlVzZSB5b3VyIHBsYWNlbWVudHMuPC9oMz48cD5UdXJuIHN0dWRpby1zdXBwbGllZCBzdHVkZW50IGxldmVscyBpbnRvIHJlbGV2YW50IGNsYXNzIG9wdGlvbnMuPC9wPjwvZGl2PgogICAgICAgICAgICAgICAgPGRpdj48c3Bhbj4wMzwvc3Bhbj48aDM+S2VlcCB5b3VyIHJlZ2lzdHJhdGlvbi48L2gzPjxwPkZhbWlsaWVzIHVzZSB5b3VyIGV4aXN0aW5nIHJlZ2lzdHJhdGlvbiBzeXN0ZW0gdG8gZW5yb2xsIGFuZCBwYXkuPC9wPjwvZGl2PgogICAgICAgICAgICAgICAgPGRpdj48c3Bhbj4wNDwvc3Bhbj48aDM+TWFrZSBhbnN3ZXJzIGVhc2llciB0byBmaW5kLjwvaDM+PHA+SGVscCBmYW1pbGllcyBhbnN3ZXIg4oCcV2hpY2ggY2xhc3M/4oCdIGFuZCDigJxXaGF0IGZpdHM/4oCdIGJlZm9yZSB0aGV5IG5lZWQgdG8gZW1haWwuPC9wPjwvZGl2PgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPGRpdiBjbGFzcz0iam91cm5leS1hZG1pbiI+CiAgICAgICAgICAgICAgICA8ZGl2PjxoMz5DaGVjayBpdCBiZWZvcmUgaXQgZ29lcyBsaXZlLjwvaDM+PHA+U2VlIGltcG9ydCBlcnJvcnMsIHJlYWR5LXRvLXB1Ymxpc2ggdXBsb2FkcywgYW5kIHRoZSBjdXJyZW50IHNjaGVkdWxlIGluIG9uZSBwbGFjZS48L3A+PHgtZGVubGllLXNjcmVlbiBmaWxlPSIxNy1zY2hlZHVsZS1pbXBvcnRzLndlYnAiIGFsdD0iU2NoZWR1bGUgaW1wb3J0IGhpc3Rvcnkgc2hvd2luZyBjdXJyZW50LCBmYWlsZWQsIHJlYWR5LCBhbmQgcHJldmlvdXMgdXBsb2FkcyB3aXRoIHJvdyB2YWxpZGF0aW9uIGNvdW50cyIgY2FwdGlvbj0iSW1wb3J0IHN0YXR1cyBtYWtlcyBzY2hlZHVsZSBjaGFuZ2VzIGVhc2llciB0byByZXZpZXcuIiAvPjwvZGl2PgogICAgICAgICAgICAgICAgPGRpdj48aDM+S2VlcCBzZWFzb25zIG9yZ2FuaXplZC48L2gzPjxwPlNldCBzZWFzb24gZGF0ZXMsIHJlZ2lzdHJhdGlvbiB3aW5kb3dzLCBhbmQgdGhlIGRlZmF1bHQgc2Vhc29uIGZhbWlsaWVzIHNlZS48L3A+PHgtZGVubGllLXNjcmVlbiBmaWxlPSIxMC1zZWFzb24tbWFuYWdlbWVudC53ZWJwIiBhbHQ9IlNlYXNvbiBtYW5hZ2VtZW50IHNob3dpbmcgZmFsbCBhbmQgc3VtbWVyIGRhdGVzLCByZWdpc3RyYXRpb24gd2luZG93cywgYW5kIHB1Ymxpc2hpbmcgc3RhdHVzIiBjYXB0aW9uPSJGYWxsIGFuZCBzdW1tZXIgc2NoZWR1bGVzIGhhdmUgdGhlaXIgb3duIHNldHRpbmdzLiIgLz48L2Rpdj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICA8L3NlY3Rpb24+CgogICAgPHNlY3Rpb24gY2xhc3M9ImNvbnRhaW5lciBqb3VybmV5LXNlY3Rpb24gc2VjdGlvbi1yZXZlYWwiIGlkPSJpbnRlcmVzdCI+CiAgICAgICAgPHAgY2xhc3M9ImpvdXJuZXktZXllYnJvdyI+MDMgLyBJbnNpZ2h0PC9wPgogICAgICAgIDxkaXYgY2xhc3M9ImpvdXJuZXktc3BsaXQgYWxpZ24taXRlbXMtY2VudGVyIj4KICAgICAgICAgICAgPGRpdiBjbGFzcz0icGxhY2VtZW50Ij4KICAgICAgICAgICAgICAgIDxoMj5TZWUgaW50ZXJlc3QgYmVmb3JlIDxlbT5lbnJvbGxtZW50LjwvZW0+PC9oMj4KICAgICAgICAgICAgICAgIDxwPlRyYWNrIHN1Ym1pdHRlZCBwbGFucywgcGFydGljaXBhdGluZyBmYW1pbGllcywgYW5kIGNsYXNzIHNlbGVjdGlvbnMuPC9wPgogICAgICAgICAgICAgICAgPHA+U2VlIHdoaWNoIGNsYXNzZXMgZmFtaWxpZXMgYWRkIG1vc3Qgb2Z0ZW4uIFVzZSB0aGF0IGNvbnRleHQgdG8gZ3VpZGUgZm9sbG93LXVwLjwvcD4KICAgICAgICAgICAgICAgIDxwIGNsYXNzPSJqb3VybmV5LXRha2Vhd2F5Ij48c3Ryb25nPkdvb2QgdG8ga25vdzwvc3Ryb25nPlRoZXNlIGFyZSBpbnRlcmVzdCBzaWduYWxzLiBDb25maXJtZWQgZW5yb2xsbWVudCBzdGF5cyBpbiB5b3VyIHJlZ2lzdHJhdGlvbiBzeXN0ZW0uPC9wPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPHgtZGVubGllLXNjcmVlbiBmaWxlPSIwNy1pbnRlcmVzdC1hbmFseXRpY3Mud2VicCIgYWx0PSJJbnRlcmVzdCBhbmFseXRpY3Mgc2hvd2luZyBjbGFzcy1wbGFuIHRvdGFscyBhbmQgYSB0YWJsZSBvZiBtb3N0LXNlbGVjdGVkIGNsYXNzZXMiIGNhcHRpb249IkV4YW1wbGUgZGFzaGJvYXJkIGRhdGEgaWxsdXN0cmF0ZXMgaG93IGZhbWlsaWVz4oCZIGNob2ljZXMgYmVjb21lIHVzZWZ1bCBzdHVkaW8gaW5zaWdodC4iIC8+CiAgICAgICAgPC9kaXY+CiAgICA8L3NlY3Rpb24+CgogICAgPHNlY3Rpb24gY2xhc3M9ImpvdXJuZXktZW5kaW5nIiBpZD0ic3R1ZGlvLWludGVyZXN0Ij48ZGl2IGNsYXNzPSJjb250YWluZXIgam91cm5leS1zcGxpdCI+PGRpdj48cCBjbGFzcz0iam91cm5leS1leWVicm93Ij5CdWlsdCB3aXRoIHN0dWRpbyB0ZWFtczwvcD48aDI+V29yayB3aXRoIHNvbWVvbmUgd2hvIGtub3dzIHlvdXIgc3R1ZGlvIGRheS48L2gyPjwvZGl2PjxkaXY+PHA+SeKAmW0gRGVubmlzIFdpbGxpYW1zLCBhIGRhbmNlIGVkdWNhdG9yIGFuZCB3ZWIgZGV2ZWxvcGVyLiBJIGJ1aWx0IERlbmxpZSB3aXRoIGlucHV0IGZyb20gc3R1ZGlvIHRlYW1zIGFuZCB0aGUgZmFtaWxpZXMgdGhleSBzZXJ2ZS48L3A+PHA+PGEgaHJlZj0ie3sgcm91dGUoJ3Rlc3RpbW9uaWFscycpIH19IiBjbGFzcz0iam91cm5leS10ZXh0LWxpbmsiPk1lZXQgRGVubmlzIGFuZCBoZWFyIGZyb20gc3R1ZGlvIG93bmVycyDihpI8L2E+PC9wPkBpbmNsdWRlKCdfZGVubGllLWNvbnRhY3QnKTwvZGl2PjwvZGl2Pjwvc2VjdGlvbj4KPC9hcnRpY2xlPgpAZW5kc2VjdGlvbgo=
+@extends('layouts.denlie')
+@section('title', 'The Denlie Studio Enrollment System | Denlie')
+@section('description', 'Help families find their next class with Denlie Class Finder and follow up on their class plans.')
+@section('content')
+<article class="journey">
+    <header class="container denlie-product-hero">
+        <div>
+            <p class="journey-eyebrow">The Denlie Studio Enrollment System</p>
+            <h1>Denlie.</h1>
+            <div class="journey-intro d-block"><p>Your studio website.<br><em>Personal to every family.</em></p></div>
+            <a href="#families" class="journey-text-link">Explore Denlie <span aria-hidden="true">↓</span></a>
+        </div>
+        <x-project-media device="laptop" image="/images/denlie/23-homepage-desktop.webp" alt="A studio-branded Denlie website" caption="Your studio’s identity. A connected family experience." />
+    </header>
+
+    <section class="container journey-section section-reveal" id="families">
+        <div class="journey-section-heading"><p class="journey-eyebrow">01 / For families</p><h2>Two kinds of families.<br><em>One place to start.</em></h2><p>New families explore your classes. Returning families bring their placement. Both end up with a plan they can act on.</p></div>
+        <div class="journey-lanes">
+            <div class="journey-lane scheduling">
+                <p class="journey-lane-label">New families</p>
+                <section class="journey-entry">
+                    <h3>Find a first class</h3>
+                    <p>Denlie Class Finder filters your schedule by age, dance style, and available days.</p>
+                </section>
+            </div>
+            <div class="journey-lane placement">
+                <p class="journey-lane-label">Returning families</p>
+                <section class="journey-entry">
+                    <h3>Use a dancer’s placement</h3>
+                    <p>Returning dancers see classes that fit their placement and schedule.</p>
+                </section>
+            </div>
+        </div>
+        <div class="journey-split mt-5 align-items-center">
+            <div><h2>Compare classes.</h2><p>Filter by season, age, style, and day.</p><p>See matching classes with times, teachers, and locations.</p></div>
+            <x-denlie-screen file="25-class-finder-desktop.webp" alt="Denlie Class Finder showing season and age filters alongside My Class Plan" caption="Compare classes and build a family plan." />
+        </div>
+        <div class="journey-split mt-5 align-items-center">
+            <x-denlie-screen file="27-selected-class-plan.webp" alt="Matching classes for age four on Monday, with two classes added to My Class Plan" caption="Matching results and selected classes stay together." />
+            <div><h2>Save a class plan.</h2><p>Families can save their selections and email the plan to themselves, with a copy for your team.</p></div>
+        </div>
+    </section>
+
+    <section class="journey-convergence" id="studio-team">
+        <div class="container journey-section section-reveal">
+            <div class="journey-section-heading"><p class="journey-eyebrow">02 / For your studio team</p><h2>Help your admin team.</h2></div>
+            <div class="journey-principles journey-principles--pair mt-0">
+                <div><span>01</span><h3>Bring your schedule.</h3><p>Import class data. Review it. Publish the schedule families will use.</p></div>
+                <div><span>02</span><h3>Use your placements.</h3><p>Turn studio-supplied student levels into relevant class options.</p></div>
+                <div><span>03</span><h3>Keep your registration.</h3><p>Families use your existing registration system to enroll and pay.</p></div>
+                <div><span>04</span><h3>Make answers easier to find.</h3><p>Help families answer “Which class?” and “What fits?” before they need to email.</p></div>
+            </div>
+            <div class="journey-admin">
+                <div><h3>Check it before it goes live.</h3><p>See import errors, ready-to-publish uploads, and the current schedule in one place.</p><x-denlie-screen file="17-schedule-imports.webp" alt="Schedule import history showing current, failed, ready, and previous uploads with row validation counts" caption="Import status makes schedule changes easier to review." /></div>
+                <div><h3>Keep seasons organized.</h3><p>Set season dates, registration windows, and the default season families see.</p><x-denlie-screen file="10-season-management.webp" alt="Season management showing fall and summer dates, registration windows, and publishing status" caption="Fall and summer schedules have their own settings." /></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container journey-section section-reveal" id="interest">
+        <p class="journey-eyebrow">03 / Insight</p>
+        <div class="journey-split align-items-center">
+            <div class="placement">
+                <h2>See interest before <em>enrollment.</em></h2>
+                <p>Track submitted plans, participating families, and class selections.</p>
+                <p>See which classes families add most often. Use that context to guide follow-up.</p>
+                <p class="journey-takeaway"><strong>Good to know</strong>These are interest signals. Confirmed enrollment stays in your registration system.</p>
+            </div>
+            <x-denlie-screen file="07-interest-analytics.webp" alt="Interest analytics showing class-plan totals and a table of most-selected classes" caption="Example dashboard data illustrates how families’ choices become useful studio insight." />
+        </div>
+    </section>
+
+    <section class="journey-ending" id="studio-interest"><div class="container journey-split"><div><p class="journey-eyebrow">Built with studio teams</p><h2>Work with someone who knows your studio day.</h2></div><div><p>I’m Dennis Williams, a dance educator and web developer. I built Denlie with input from studio teams and the families they serve.</p><p><a href="{{ route('testimonials') }}" class="journey-text-link">Meet Dennis and hear from studio owners →</a></p>@include('_denlie-contact')</div></div></section>
+</article>
+@endsection

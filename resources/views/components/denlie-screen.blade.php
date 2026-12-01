@@ -1,1 +1,2 @@
-QHByb3BzKFsnZmlsZScsICdhbHQnLCAnY2FwdGlvbiddKQo8eC1wcm9qZWN0LW1lZGlhIDppbWFnZT0iJy9pbWFnZXMvZGVubGllLycgLiAkZmlsZSIgOmFsdD0iJGFsdCIgOmNhcHRpb249IiRjYXB0aW9uIiBsYWJlbD0iRGVubGllIiBjbGFzcz0ibWItMCIgLz4K
+@props(['file', 'alt', 'caption'])
+<x-project-media :image="'/images/denlie/' . $file" :alt="$alt" :caption="$caption" label="Denlie" class="mb-0" />
