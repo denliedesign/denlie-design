@@ -1,5 +1,1 @@
-<footer class="container py-4 border-top denlie-footer font-sm">
-    <a href="{{ route('home') }}" class="deep-charcoal">© {{ date('Y') }} Denlie</a>
-    <nav aria-label="Footer navigation"><a href="{{ route('denlie.platform') }}">Denlie Platform</a><a href="{{ route('custom-websites') }}">Custom Websites</a><a href="{{ route('portfolio.denlie') }}">Our Work</a></nav>
-    <a class="deep-charcoal" href="mailto:customdenlie@gmail.com">customdenlie@gmail.com</a>
-</footer>
+PGZvb3RlciBjbGFzcz0iY29udGFpbmVyIHB5LTQgYm9yZGVyLXRvcCBkZW5saWUtZm9vdGVyIGZvbnQtc20iPgogICAgPGEgaHJlZj0ie3sgcm91dGUoJ2hvbWUnKSB9fSIgY2xhc3M9ImRlZXAtY2hhcmNvYWwiPsKpIHt7IGRhdGUoJ1knKSB9fSBEZW5saWU8L2E+CiAgICA8bmF2IGFyaWEtbGFiZWw9IkZvb3RlciBuYXZpZ2F0aW9uIj48YSBocmVmPSJ7eyByb3V0ZSgnZGVubGllLnBsYXRmb3JtJykgfX0iPkRlbmxpZTwvYT48YSBocmVmPSJ7eyByb3V0ZSgndGVzdGltb25pYWxzJykgfX0iPlRlc3RpbW9uaWFsczwvYT48YSBocmVmPSJ7eyByb3V0ZSgncG9ydGZvbGlvLmRlbmxpZScpIH19Ij5PdXIgc3Rvcnk8L2E+PC9uYXY+CiAgICA8YSBjbGFzcz0iZGVlcC1jaGFyY29hbCIgaHJlZj0ibWFpbHRvOmN1c3RvbWRlbmxpZUBnbWFpbC5jb20iPmN1c3RvbWRlbmxpZUBnbWFpbC5jb208L2E+CjwvZm9vdGVyPgo=

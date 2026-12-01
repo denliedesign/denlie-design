@@ -1,16 +1,1 @@
-<nav class="denlie-global-nav container" aria-label="Main navigation">
-    <a href="{{ route('home') }}" class="denlie-global-logo" aria-label="Denlie home" @if(request()->routeIs('home')) aria-current="page" @endif><img src="/images/denlie-logo-super-cropped.png" alt="Denlie" width="170" height="64"></a>
-    <div class="denlie-global-links">
-        <a href="{{ route('denlie.platform') }}" @if(request()->routeIs('denlie.platform')) aria-current="page" @endif>Denlie Platform <span class="denlie-preview-badge">Preview</span></a>
-        <a href="{{ route('custom-websites') }}" @if(request()->routeIs('custom-websites')) aria-current="page" @endif>Custom Websites</a>
-        <a href="{{ route('portfolio.denlie') }}" @if(request()->routeIs('portfolio.denlie')) aria-current="page" @endif>Our Work</a>
-        <a href="{{ route('home') }}#studio-interest" class="denlie-contact-link">Contact</a>
-    </div>
-</nav>
-@if(request()->routeIs('denlie.platform'))
-    <nav class="denlie-section-nav" aria-label="On this platform page"><span>Explore the platform</span><a href="#explore">Overview</a><a href="#how-it-works">How it works</a><a href="#about-denlie">About</a><a href="#pricing">Get involved</a></nav>
-@elseif(request()->routeIs('custom-websites'))
-    <nav class="denlie-section-nav" aria-label="On this custom websites page"><span>Custom websites</span><a href="#what-you-get">What you get</a><a href="#testimonials">Website work</a><a href="#pricing">Pricing</a><a href="#about">About Dennis</a></nav>
-@elseif(request()->routeIs('portfolio.denlie'))
-    <nav class="denlie-section-nav" aria-label="On this project story"><span>The Denlie story</span><a href="#origins">The origins</a><a href="#mdu-levels">MDU Levels</a><a href="#denlie-platform">Denlie Platform</a></nav>
-@endif
+PG5hdiBjbGFzcz0iZGVubGllLWdsb2JhbC1uYXYgY29udGFpbmVyIiBhcmlhLWxhYmVsPSJNYWluIG5hdmlnYXRpb24iPgogICAgPGEgaHJlZj0ie3sgcm91dGUoJ2hvbWUnKSB9fSIgY2xhc3M9ImRlbmxpZS1nbG9iYWwtbG9nbyIgYXJpYS1sYWJlbD0iRGVubGllIGhvbWUiPjxpbWcgc3JjPSIvaW1hZ2VzL2RlbmxpZS1sb2dvLXN1cGVyLWNyb3BwZWQucG5nIiBhbHQ9IkRlbmxpZSIgd2lkdGg9IjE3MCIgaGVpZ2h0PSI2NCI+PC9hPgogICAgPGRpdiBjbGFzcz0iZGVubGllLWdsb2JhbC1saW5rcyI+CiAgICAgICAgPGEgaHJlZj0ie3sgcm91dGUoJ2RlbmxpZS5wbGF0Zm9ybScpIH19IiBAaWYocmVxdWVzdCgpLT5yb3V0ZUlzKCdkZW5saWUucGxhdGZvcm0nKSkgYXJpYS1jdXJyZW50PSJwYWdlIiBAZW5kaWY+SG93IERlbmxpZSB3b3JrczwvYT4KICAgICAgICA8YSBocmVmPSJ7eyByb3V0ZSgndGVzdGltb25pYWxzJykgfX0iIEBpZihyZXF1ZXN0KCktPnJvdXRlSXMoJ3Rlc3RpbW9uaWFscycpKSBhcmlhLWN1cnJlbnQ9InBhZ2UiIEBlbmRpZj5UZXN0aW1vbmlhbHM8L2E+CiAgICAgICAgPGEgaHJlZj0ie3sgcm91dGUoJ3BvcnRmb2xpby5kZW5saWUnKSB9fSIgQGlmKHJlcXVlc3QoKS0+cm91dGVJcygncG9ydGZvbGlvLmRlbmxpZScpKSBhcmlhLWN1cnJlbnQ9InBhZ2UiIEBlbmRpZj5PdXIgc3Rvcnk8L2E+CiAgICAgICAgPGRpdiBjbGFzcz0iZC1mbGV4IGFsaWduLWl0ZW1zLWNlbnRlciBnYXAtMyI+CiAgICAgICAgICAgIDxhIGhyZWY9Im1haWx0bzpjdXN0b21kZW5saWVAZ21haWwuY29tIj5FbWFpbCB1czwvYT4KICAgICAgICAgICAgPGEgaHJlZj0iaHR0cHM6Ly9jYWxlbmRhci5hcHAuZ29vZ2xlL1VaTjR2dndVNmQ3RFpBREg3IiBjbGFzcz0iZGVubGllLWNvbnRhY3QtbGluayI+Qm9vayBhIGNhbGw8L2E+CiAgICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KPC9uYXY+Cg==

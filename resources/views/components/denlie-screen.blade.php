@@ -1,3 +1,1 @@
-@props(['file', 'alt', 'caption'])
-<x-project-media :image="'/images/denlie/' . $file" :alt="$alt" :caption="$caption" label="Denlie Platform · Development preview" class="mb-0" />
-<p class="font-xs text-muted mt-2 mb-0">Demo preview of Denlie in development. Design, features, and availability may change before release.</p>
+QHByb3BzKFsnZmlsZScsICdhbHQnLCAnY2FwdGlvbiddKQo8eC1wcm9qZWN0LW1lZGlhIDppbWFnZT0iJy9pbWFnZXMvZGVubGllLycgLiAkZmlsZSIgOmFsdD0iJGFsdCIgOmNhcHRpb249IiRjYXB0aW9uIiBsYWJlbD0iRGVubGllIiBjbGFzcz0ibWItMCIgLz4K
