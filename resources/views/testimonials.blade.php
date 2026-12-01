@@ -17,12 +17,6 @@
             <x-testimonial-mt order="odd" background="soft-gold" state="TEXAS" scroll="seventeen" logo="seventeen" studio="Studio 17" quote="Dennis created an awesome design for my website and has been so easy to work with over the last year or so! He has great communication and gets things done efficiently."  />
         </section>
     </div>
-    <section class="blush-pink-bg py-5" id="studio-impact">
-        <div class="container">
-            <h2 class="font-lg">How Denlie helps at Misty’s Dance Unlimited</h2>
-            <p class="font-md">In its first two weeks, Denlie helped the studio hear from more than a dozen prospective families. Each class plan shows the team which classes caught a family’s eye, so staff can follow up with a specific next step.</p>
-        </div>
-    </section>
     <section class="container py-5" id="about">
         <div class="row g-4 align-items-center">
             <div class="col-12 col-md-4"><img src="/images/contact-dennis-new.jpg" class="denlie-founder-image" alt="Dennis Williams" loading="lazy"></div>

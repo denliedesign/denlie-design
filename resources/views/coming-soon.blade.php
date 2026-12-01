@@ -22,11 +22,6 @@
             </div>
         </div>
     </section>
-    <section class="container py-5">
-        <h2 class="font-lg">Denlie at Misty’s Dance Unlimited</h2>
-        <p class="font-md">More than a dozen prospective families shared their class interests in the first two weeks. Staff could follow up knowing which classes each family was considering.</p>
-        <a href="{{ route('testimonials') }}" class="denlie-text-link">Read studio testimonials →</a>
-    </section>
     <section class="container pb-5" id="studio-interest">
         <h2 class="font-lg">Could Denlie help your studio?</h2>
         @include('_denlie-contact')
