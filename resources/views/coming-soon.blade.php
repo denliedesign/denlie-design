@@ -12,7 +12,6 @@
                 <p>Denlie turns your studio website into a place where every family can answer that question, by age, level, and availability.</p>
                 <div class="journey-hero-actions">
                     <a href="{{ route('denlie.platform') }}" class="denlie-button soft-gold-bg deep-charcoal">See how Denlie works →</a>
-                    <a href="{{ route('portfolio.denlie') }}" class="journey-text-link">Read our story →</a>
                 </div>
             </div>
         </div>

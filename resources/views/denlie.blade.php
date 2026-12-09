@@ -51,22 +51,22 @@
                 <div><span>04</span><h3>Make answers easier to find.</h3><p>Help families answer “Which class?” and “What fits?” before they need to email.</p></div>
             </div>
             <div class="journey-admin">
-                <div><h3>Check it before it goes live.</h3><p>See import errors, ready-to-publish uploads, and the current schedule in one place.</p><x-denlie-screen file="17-schedule-imports.webp" alt="Schedule import history showing current, failed, ready, and previous uploads with row validation counts" caption="Import status makes schedule changes easier to review." /></div>
-                <div><h3>Keep seasons organized.</h3><p>Set season dates, registration windows, and the default season families see.</p><x-denlie-screen file="10-season-management.webp" alt="Season management showing fall and summer dates, registration windows, and publishing status" caption="Fall and summer schedules have their own settings." /></div>
+                <div><h3>Check it before it goes live.</h3><p>See import errors, ready-to-publish uploads, and the current schedule in one place.</p>{{-- <x-denlie-screen file="17-schedule-imports.webp" alt="Schedule import history showing current, failed, ready, and previous uploads with row validation counts" caption="Import status makes schedule changes easier to review." /> --}}</div>
+                <div><h3>Keep seasons organized.</h3><p>Set season dates, registration windows, and the default season families see.</p>{{-- <x-denlie-screen file="10-season-management.webp" alt="Season management showing fall and summer dates, registration windows, and publishing status" caption="Fall and summer schedules have their own settings." /> --}}</div>
             </div>
         </div>
     </section>
 
     <section class="container journey-section section-reveal" id="interest">
         <p class="journey-eyebrow">03 / Insight</p>
-        <div class="journey-split align-items-center">
+        <div class="col-lg-8">
             <div class="placement">
                 <h2>See interest before <em>enrollment.</em></h2>
                 <p>Track submitted plans, participating families, and class selections.</p>
                 <p>See which classes families add most often. Use that context to guide follow-up.</p>
                 <p class="journey-takeaway"><strong>Good to know</strong>These are interest signals. Confirmed enrollment stays in your registration system.</p>
             </div>
-            <x-denlie-screen file="07-interest-analytics.webp" alt="Interest analytics showing class-plan totals and a table of most-selected classes" caption="Example dashboard data illustrates how families’ choices become useful studio insight." />
+            {{-- <x-denlie-screen file="07-interest-analytics.webp" alt="Interest analytics showing class-plan totals and a table of most-selected classes" caption="Example dashboard data illustrates how families’ choices become useful studio insight." /> --}}
         </div>
     </section>
 

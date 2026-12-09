@@ -26,8 +26,6 @@ Route::redirect('/preview/denlie-7f3b9c', '/platform', 301)->name('denlie.previe
 
 Route::view('/testimonials', 'testimonials')->name('testimonials');
 Route::redirect('/custom-websites', '/testimonials', 301)->name('custom-websites');
-Route::view('/portfolio/denlie', 'class-match-journey')->name('portfolio.denlie');
-Route::redirect('/portfolio/class-match', '/portfolio/denlie', 301)->name('portfolio.class-match');
 
 Route::redirect('/mt', '/platform', 301);
 

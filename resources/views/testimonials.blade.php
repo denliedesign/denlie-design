@@ -29,7 +29,6 @@
                 <p class="journey-eyebrow">The person behind Denlie</p>
                 <h2>Meet Dennis <em>Williams.</em></h2>
                 <p>I teach ballet, modern, and tumbling, and I’ve worked with studio owners since 2019. I built Denlie around a question I hear from parents in the hallway: “Which class should my child take?”</p>
-                <a href="{{ route('portfolio.denlie') }}" class="journey-text-link">Read the story behind Denlie →</a>
             </div>
         </div>
     </section>

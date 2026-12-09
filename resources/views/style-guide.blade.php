@@ -32,7 +32,7 @@
         <div class="journey-intro">
             <p>Quiet paper, deep navy, a touch of gold.<br>Editorial, personal, and true.</p>
             <div>
-                <p>Every color, type style, and shared component used on denliedesign.com, rendered with the live stylesheets. When pages disagree, <a class="journey-text-link" href="{{ route('portfolio.denlie') }}">Our story</a> is the reference.</p>
+                <p>Every color, type style, and shared component used on denliedesign.com, rendered with the live stylesheets. When pages disagree, Our story is the reference.</p>
                 <nav class="guide-toc" aria-label="Style guide sections">
                     <a href="#voice">Voice</a><a href="#logo">Logo</a><a href="#color">Color</a><a href="#type">Type</a><a href="#actions">Actions</a><a href="#story">Story components</a><a href="#media">Media</a><a href="#layout">Layout</a>
                 </nav>
