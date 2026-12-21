@@ -1,0 +1,21 @@
+name: Verify frontend dependencies
+on:
+  push:
+    branches: [maintenance/dec-2026-cross-spawn]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts --no-fund --no-audit
+      - run: node -e "require('node:assert/strict').equal(require('cross-spawn/package.json').version,'7.1.1')"
+      - run: npm run build
+      - run: test -s public/build/manifest.json
